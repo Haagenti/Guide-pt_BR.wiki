@@ -54,6 +54,6 @@ Por mais que um sistema com downgrade parcial possa exibir que está no firmware
 21. Abra o EmuNAND9 **(várias tentativas podem ser necessárias)**
 22. Vá para "EmuNAND Manager Options" e faça um backup da SysNAND para `sysNAND.bin`
 23. Aperte Select no menu principal para ejetar o cartão SD
-24. Coloque o cartão SD em seu computador e depois copie o arquivo `sysNAND.bin` para algum lugar seguro. É recomendado que você guarde bem este backup, já que ele que o salvará no futuro caso qualquer coisa dê errado. **(O tamanho do backup deverá ser igual a um dos tamanhos citados [nesta](https://github.com/Haagenti/Guide/wiki/Tamanhos-de-NAND) página. Caso contrário, você deverá deletá-lo e realizar um novo backup!)**
+24. Coloque o cartão SD em seu computador e depois copie o arquivo `sysNAND.bin` para algum lugar seguro. É recomendado que você guarde bem este backup, já que ele que o salvará no futuro caso qualquer coisa dê errado. **(O tamanho do backup deverá ser igual a um dos tamanhos citados [nesta](https://github.com/Haagenti/Guide-pt_BR/wiki/Tamanhos-de-NAND) página. Caso contrário, você deverá deletá-lo e realizar um novo backup!)**
 25. Você pode deletar o arquivo `sysNAND.bin` do cartão SD após copiá-lo
 26. Coloque o cartão SD novamente no 3DS e depois aperte Start para reiniciar

@@ -1,4 +1,4 @@
-**Se o aparelho estiver travado na versão 2.1.0, leia as informações contidas [nesta](https://github.com/Haagenti/Guide/wiki/3DS-Travado-(2.1.0-Sem-Browser-Funcional)) página antes de tentar qualquer coisa. Elas podem evitar que você acabe com um 3DS inutilizável!**
+**Se o aparelho estiver travado na versão 2.1.0, leia as informações contidas [nesta](https://github.com/Haagenti/Guide-pt_BR/wiki/3DS-Travado-(2.1.0-Sem-Browser-Funcional)) página antes de tentar qualquer coisa. Elas podem evitar que você acabe com um 3DS inutilizável!**
 
 O OTP é uma região única de cada console de onde presume-se que as chaves do sistema são derivadas, mesmo que não se saiba como.
 
@@ -8,7 +8,7 @@ Desde a versão de firmware 3.0, o OTP é trancado logo quando a SysNAND é inic
 
 Se já possui a EmuNAND instalada, você pode seguir esta parte sem precisar trocar a instalação para RedNAND. Simplesmente leia todos os passos que envolvem a RedNAND como se referissem à EmuNAND.
 
-Para mais informações técnicas sobre a OTP, leia [esta](https://github.com/Haagenti/Guide/wiki/Informações-sobre-o-OTP) página ou [este](https://3dbrew.org/wiki/OTP_Registers) artigo em inglês.
+Para mais informações técnicas sobre a OTP, leia [esta](https://github.com/Haagenti/Guide-pt_BR/wiki/Informações-sobre-o-OTP) página ou [este](https://3dbrew.org/wiki/OTP_Registers) artigo em inglês.
 
 **A RedNAND DEVE ser da mesma região da SysNAND ou você IRÁ INUTILIZAR O 3DS. Se você mudou a região da RedNAND, você DEVERÁ criar uma NOVA RedNAND ou você IRÁ INUTILIZAR O 3DS.**
 
@@ -57,7 +57,7 @@ Para mais informações técnicas sobre a OTP, leia [esta](https://github.com/Ha
 23. Entre nas opções da SysNAND no menu principal
 24. Realize um backup da SysNAND para o arquivo `sysNAND_original.bin`
 25. Pressione Select no menu principal para ejetar o cartão SD
-26. Coloque o cartão SD em seu computador e copie os arquivos `sysNAND_original.bin` e `emuNAND_original.bin` para uma pasta segura em seu computador, você precisará destes arquivos no futuro **(Os backups deverão possuir algum dos tamanhos citados [nesta](https://github.com/Haagenti/Guide/wiki/Tamanhos-de-NAND) página. Caso contrário, delete-os e realize novos backups!)**
+26. Coloque o cartão SD em seu computador e copie os arquivos `sysNAND_original.bin` e `emuNAND_original.bin` para uma pasta segura em seu computador, você precisará destes arquivos no futuro **(Os backups deverão possuir algum dos tamanhos citados [nesta](https://github.com/Haagenti/Guide-pt_BR/wiki/Tamanhos-de-NAND) página. Caso contrário, delete-os e realize novos backups!)**
 27. Delete os arquivos `emuNAND_original.bin` e `sysNAND_original.bin` do cartão SD
 28. Reinsira o cartão SD no 3DS, aperte Start e Direita ao mesmo tempo para reiniciar e depois inicie a RedNAND utilizando qualquer firmware modificado (se você seguiu a Parte 3 do guia, você pode fazer isso iniciando o Luma3DS através do HomeBrew Launcher)
 29. Inicie o aplicativo Health and Safety (que agora é o FBI) na RedNAND
@@ -87,10 +87,10 @@ Para mais informações técnicas sobre a OTP, leia [esta](https://github.com/Ha
 13. Reinicie o console na SysNAND, e depois inicie o HomeBrew Launcher através da porta de entrada de sua escolha
 14. Abra o OTPHelper
 15. Selecione a opção "One Click Setup" e confirme. Isto pode demorar algum tempo.         
-**(Se o processo falhar ou retornar algum erro, NÃO SIGA EM FRENTE ou você pode INUTILIZAR O APARELHO. Você deverá [seguir este guia de resolução de problemas](https://github.com/Haagenti/Guide/wiki/Resolução-de-Problemas#ts_otphelper_verify_fail))**
+**(Se o processo falhar ou retornar algum erro, NÃO SIGA EM FRENTE ou você pode INUTILIZAR O APARELHO. Você deverá [seguir este guia de resolução de problemas](https://github.com/Haagenti/Guide-pt_BR/wiki/Resolução-de-Problemas#ts_otphelper_verify_fail))**
 16. Cruze os dedos
 17. Reinicie o aparelho
-18. Ao iniciar, se o aparelho travar em uma tela preta, reinicie com o cartão SD inserido, remova-o e depois reinsira quando o menu inicial aparecer. Se isto também falhar, [siga este guia de resolução de problemas](https://github.com/Haagenti/Guide/wiki/Resolução-de-Problemas#ts_sys_down)
+18. Ao iniciar, se o aparelho travar em uma tela preta, reinicie com o cartão SD inserido, remova-o e depois reinsira quando o menu inicial aparecer. Se isto também falhar, [siga este guia de resolução de problemas](https://github.com/Haagenti/Guide-pt_BR/wiki/Resolução-de-Problemas#ts_sys_down)
 
 ##### Seção III - Extraindo o OTP
 

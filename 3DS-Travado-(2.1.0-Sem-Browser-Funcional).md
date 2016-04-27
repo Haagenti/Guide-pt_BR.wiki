@@ -2,7 +2,7 @@
 
 Se você realizou downgrade para a versão 2.1.0 **em um 3DS Original, 2DS ou New 3DS**, mas por algum motivo o **browser não funciona**, este guia é para você.
 
-Se você realizou downgrade para a versão 2.1.0 **em um 3DS Original ou 2DS**, mas por algum motivo não tem **nenhum backup funcional da NAND** (com o browser funcionando ou não), você pode atualizar utilizando algum [jogo em cartucho](http://www.3dsdb.com/) que contenha um update para a versão 4.X e depois seguir [este guia](https://github.com/Haagenti/Guide/wiki/Atualização-para-a-versão-9.2.0).
+Se você realizou downgrade para a versão 2.1.0 **em um 3DS Original ou 2DS**, mas por algum motivo não tem **nenhum backup funcional da NAND** (com o browser funcionando ou não), você pode atualizar utilizando algum [jogo em cartucho](http://www.3dsdb.com/) que contenha um update para a versão 4.X e depois seguir [este guia](https://github.com/Haagenti/Guide-pt_BR/wiki/Atualização-para-a-versão-9.2.0).
 
 Se você realizou downgrade para a versão 2.1.0 **em um New 3DS** mas por algum motivo não tem **nenhum backup funcional da NAND** (com o browser funcionando ou não), até o atual momento o sistema estará inutilizável. Plailect já está trabalhando em uma possível solução.
 

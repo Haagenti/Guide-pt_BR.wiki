@@ -1,4 +1,4 @@
-Esta é uma seção adicional para mudar a região da SysNAND com o arm9loaderhax e um firmware modificado já instalados. Isso é feito instalando CIAs que injetam um arquivo SecureInfo_A para a região que você quer trocar. Este guia presume que você já possui um firmware modificado instalado na SysNAND. Caso contrário, você deve seguir [este](https://github.com/Haagenti/Guide/wiki/Part-5-%28arm9loaderhax-%26-Cakes%29#installing-fbi-into-sysnand) guia primeiro.
+Esta é uma seção adicional para mudar a região da SysNAND com o arm9loaderhax e um firmware modificado já instalados. Isso é feito instalando CIAs que injetam um arquivo SecureInfo_A para a região que você quer trocar. Este guia presume que você já possui um firmware modificado instalado na SysNAND. Caso contrário, você deve seguir [este](https://github.com/Haagenti/Guide-pt_BR/wiki/Part-5-%28arm9loaderhax-%26-Cakes%29#installing-fbi-into-sysnand) guia primeiro.
 
 **Você DEVE já ter completado a Parte 5 e instalado o arm9loaderhax. Caso contrário, o 3DS FICARÁ INUTILIZÁVEL.**
 

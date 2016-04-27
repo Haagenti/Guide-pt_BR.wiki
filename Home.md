@@ -4,7 +4,7 @@
 
 Este guia foi escrito de maneira a levar um 3DS totalmente sem modificações e com firmware de fábrica a um firmware modificado iniciado pelo arm9loaderhax (o que permite o controle quase total do aparelho para instalações de software, etc.).
 
-**Caso você não saiba exatamente qual tipo de 3DS você possui, clique [aqui](https://github.com/Haagenti/Guide/wiki/Informações-sobre-os-Aparelhos) para imagens de cada tipo de console.**
+**Caso você não saiba exatamente qual tipo de 3DS você possui, clique [aqui](https://github.com/Haagenti/Guide-pt_BR/wiki/Informações-sobre-os-Aparelhos) para imagens de cada tipo de console.**
 
 Este guia funcionará no New 3DS, no 3DS original e no 2DS; nas regiões EUR, JAP e USA; e nos firmwares de versão 10.7.0 ou inferior.
 

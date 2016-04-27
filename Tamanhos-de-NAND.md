@@ -4,7 +4,7 @@ Um backup de NAND válido deve ter um dos tamanhos citados abaixo.
 
 O nome da marca se refere ao fabricante do chip de NAND do console, e **não** do cartão SD.
 
-**https://github.com/Haagenti/Guide/wiki/FAQ-(Perguntas-Frequentes)#faq_rednand**
+**https://github.com/Haagenti/Guide-pt_BR/wiki/FAQ-(Perguntas-Frequentes)#faq_rednand**
 
 ##2DS:    
 

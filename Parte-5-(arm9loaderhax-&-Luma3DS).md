@@ -61,7 +61,7 @@ Para instruções de como atualizar o Luma3DS, leia [esta página](https://githu
 4. A mensagem "Exploiting arm9" deve durar apenas um instante, caso o aplicativo trave, desligue o aparelho e tente novamente
 5. Selecione a opção "Full Install"
 6. O instalador irá instalar o arm9loaderhax no aparelho (isso é bem rápido)
-7. O 3DS deverá reiniciar no menu do CakesFW. Se você ver apenas uma tela preta, [siga este guia de resolução de problemas](https://github.com/Haagenti/Guide/wiki/Resolução-de-Problemas#ts_sys_a9lh).
+7. O 3DS deverá reiniciar no menu do CakesFW. Se você ver apenas uma tela preta, [siga este guia de resolução de problemas](https://github.com/Haagenti/Guide-pt_BR/wiki/Resolução-de-Problemas#ts_sys_a9lh).
 
 ##### Seção III - Configurando o Luma3DS
 
@@ -100,7 +100,7 @@ Para instruções de como atualizar o Luma3DS, leia [esta página](https://githu
 
 1. Do menu "EmuNAND Manager Options", faça um backup da SysNAND para o arquivo `sysNAND.bin`
 2. Pressione Select no menu principal para ejetar o cartão SD e coloque-o em seu computador
-3. Renomeie o arquivo `sysNAND.bin` para `sysNAND-A9LHAX.bin` e copie-o para algum lugar seguro de seu computador. Isto é um backup da SysNAND com o arm9loaderhax instalado **(O backup deve possuir o mesmo tamanho de algum dos tamanhos citados [nesta](https://github.com/Haagenti/Guide/wiki/Tamanhos-de-NAND) página. Caso contrário, você deve deletá-lo e realizar um novo backup!)**
+3. Renomeie o arquivo `sysNAND.bin` para `sysNAND-A9LHAX.bin` e copie-o para algum lugar seguro de seu computador. Isto é um backup da SysNAND com o arm9loaderhax instalado **(O backup deve possuir o mesmo tamanho de algum dos tamanhos citados [nesta](https://github.com/Haagenti/Guide-pt_BR/wiki/Tamanhos-de-NAND) página. Caso contrário, você deve deletá-lo e realizar um novo backup!)**
 4. Delete o arquivo `sysNAND-A9LHAX.bin` do cartão SD
 5. Reinsira o cartão SD no 3DS e pressione Start para reiniciar
 6. Atualize a sua SysNAND com firmware modificado para a última versão utilizando as configurações do sistema

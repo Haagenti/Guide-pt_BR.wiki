@@ -10,7 +10,7 @@ Atualmente, o Luma3DS suporta modificações de Region Free, que permitem que os
 
 **Se você já possui a SysNAND Atualizada e deseja trocar de CFW, cada link contém instruções de como trocar de um CFW para o outro.**
 
-Use [este](https://github.com/Haagenti/Guide/wiki/Parte-5-(arm9loaderhax-&-Luma3DS)) link para instalar o Luma3DS (recomendado para iniciantes)    
-Use [este](https://github.com/Haagenti/Guide/wiki/Parte-5-(arm9loaderhax-&-CakesFW)) link para instalar o CakesFW (recomendado para usuários avançados)
+Use [este](https://github.com/Haagenti/Guide-pt_BR/wiki/Parte-5-(arm9loaderhax-&-Luma3DS)) link para instalar o Luma3DS (recomendado para iniciantes)    
+Use [este](https://github.com/Haagenti/Guide-pt_BR/wiki/Parte-5-(arm9loaderhax-&-CakesFW)) link para instalar o CakesFW (recomendado para usuários avançados)
 
 ## A caráter informativo, saiba que o AuReiNAND mudou de nome oficialmente para Luma3DS.
