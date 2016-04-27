@@ -19,7 +19,7 @@ Você será guiado através dos seguintes passos:
 5. Instalação do arm9loaderhax com os firmware modificados CakesFW ou Luma3DS para execução de código de maneira permanente na SysNAND
 
 
-**Se tudo der certo, você não perderá dado algum durante o processo. O console continuará com todos jogos, o NNID, saves, etc..**
+**Se tudo der certo, você não perderá dado algum durante o processo. O console continuará com todos os jogos, o NNID, saves, etc..**
 
 Os consoles das regiões China, Coréia e Taiwan foram lançados após a versão de firmware 4.X, que não permite a extração do OTP. Portanto, sistemas destas regiões *não* poderão realizar o downgrade para obtenção do OTP e instalação do arm9loaderhax.
 
