@@ -1,32 +1,35 @@
-[Para visitar este tutorial en Español pulsa aquí (traducido por egarrote).](http://www.elotrolado.net/hilo_mega-tuto-instalar-arm9loaderhax-y-AuReiNand_2162112)    
-[Para visitar este tutorial em português, clique aqui (traduzido por HenryLeon e asaver).](https://github.com/HenryLeonheart/Guide_Portuguese/wiki)
+#### Leia todas as páginas de introdução antes de começar.
 
-#### Read all of the introductory pages before proceeding.
+**Antes de começar a seguir o guia, você deve estar ciente dos riscos de hackear um 3DS. TODA vez que você modifica o console, há a possibilidade de que ele quebre SEM MANEIRA DE CONSERTÁ-LO. Isto é raro, mas é possível que aconteça. Por isso, certifique-se de que você está seguindo TODAS as instruções LETRA POR LETRA.**
 
-**Before beginning the guide, you must know the risks of 3DS hacking: EVERY time you modify your system, there is always the potential for an UNRECOVERABLE brick. They're rare, but still a possibility so make sure you follow ALL directions EXACTLY.**
+Este guia foi escrito de maneira a levar um 3DS totalmente sem modificações e com firmware de fábrica a um firmware modificado iniciado pelo arm9loaderhax (o que permite o controle quase total do aparelho para instalações de software, etc.).
 
-This guide is designed to help a user take a completely unmodified 3DS from full stock
-firmware to arm9loaderhax powered custom firmware (which allows almost full control of the device for things such as installing software to the home menu).
+**Caso você não saiba exatamente qual tipo de 3DS você possui, clique [aqui](https://github.com/Haagenti/Guide/wiki/Informações-sobre-os-Aparelhos) para imagens de cada tipo de console.**
 
-**There has been some confusion among users about what devices they own and their names. See [this](https://github.com/Plailect/Guide/wiki/Device-Info) page for images of each kind of 3DS.**
+Este guia funcionará no New 3DS, no 3DS original e no 2DS; nas regiões EUR, JAP e USA; e nos firmwares de versão 10.7.0 ou inferior.
 
-This guide will work on New 3DS, Old 3DS, and 2DS in the EUR, JAP, or USA regions on firmware 10.7.0 or below.
+Este guia utilizará o arm9loaderhax, o mais novo e melhor método de iniciar umfirmware modificado. Ele nos dá controle quase completo do sistema milissegundos após ser ligado, que é um efeito similar ao do BootMii (utilizado para hackear o Wii). Os benefícios são muitos, portanto, recomenda-se seguir este guia e não qualquer outro que utilize software desatualizado (como menuhax ou rxTools). (Utilizaremos o rxTools somente caso você precise atualizar o firmware do console para a versão 9.2.0 pois nada mais suporta versões de firmware tão desatualizadas.)
 
-This guide uses arm9loaderhax, the newest and best method of Custom Firmware that gives us nearly full control of the system only milliseconds into boot, which is similar to the effect of BootMii for the Wii. The benefits of this are numerous, and as such it is recommended to use this guide over any other that relies on outdated software (such as menuhax or rxTools). (We use rxTools in the 9.2.0 update guide because nothing else supports very old software versions.)
+Você será guiado através dos seguintes passos:  
 
-This guide will take you through the steps of getting an entrypoint into the HomeBrew Launcher, downgrading to 9.2.0 to re-enable ARM9-kernel exploits that were blocked, downgrading to version 2.1.0 to get the console-unique OTP, restoring back to 9.2.0, and finally installing arm9loaderhax + CakesFW / Luma3DS for permanent homebrew on SysNAND and true custom firmware.
+1. Obtenção de uma porta de entrada para o HomeBrew Launcher, para que seja possível a execução de software no console
+2. Realização de downgrade para o firmware 9.2.0, de modo a reabilitar as vulnerabilidades do kernel ARM9
+3. Downgrade para o firmware 2.1.0, para conseguir o OTP único do console
+4. Restauração do firmware 9.2.0
+5. Instalação do arm9loaderhax com os firmware modificados CakesFW ou Luma3DS para execução de código de maneira permanente na SysNAND
 
-**If everything goes according to plan, you will lose no data and end up with everything that you started with (games, NNID, saves, etc will be preserved).**
 
-The China, Korea, and Taiwan regions shipped with version 4.X which is after the OTP lockout, and as such *cannot* downgrade far enough to get their OTP or use arm9loaderhax.
+**Se tudo der certo, você não perderá dado algum durante o processo. O console continuará com todos jogos, o NNID, saves, etc..**
 
-A large part of this guide is lengthy NAND dumps and downgrades, so the entire process can take *several* hours thanks to the 3DS's slow processor.
+Os consoles das regiões China, Coréia e Taiwan foram lançados após a versão de firmware 4.X, que não permite a extração do OTP. Portanto, sistemas destas regiões *não* poderão realizar o downgrade para obtenção do OTP e instalação do arm9loaderhax.
 
-C, K, and T regions may be able to switch to U, E, or J temporarily but that is outside of the scope of this guide.
+Uma grande parte deste guia é dedicada a backups da NAND e downgrades, portanto o processo inteiro por demorar *várias horas* graças ao processador lento do 3DS.
 
-This guide was written by me with the process refined and software developed by the fine folks over at [#Cakey on Freenode](http://webchat.freenode.net/?channels=%23Cakey). See the credits page for the full credits, this guide would not exist without them.
+As regiões C, K e T podem temporariamente ser trocadas por U, E, or J; mas isto está fora do escopo deste guia.
 
-Sha256Sum | Zip File
+Este guia foi traduzido por mim, mas originalmente escrito por Plailect. O processo todo foi desenvolvido e refinado pelas pessoas do canal IRC [#Cakey no Freenode](http://webchat.freenode.net/?channels=%23Cakey) (em inglês). Acesse a página de créditos para ver todos os envolvidos, este guia não existiria sem eles.
+
+Valor Sha256 | Arquivo Zip
 :---: | :---:
 <sub>5736ec8d40303b549f11c06b3811817531e17646a91ee2bb0d94afff69cf3a4e</sub> | <sub>2.1.0E(Full).zip</sub>
 <sub>95520c64f3b42a13b8bf266b86edbef9e3ec5e32643ebb6c97f846c2a2647980</sub> | <sub>2.1.0J(Full).zip</sub>

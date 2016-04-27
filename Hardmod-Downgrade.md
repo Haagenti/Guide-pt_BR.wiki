@@ -1,5 +1,5 @@
-#### This is no longer needed thanks to a new ARM11 kernel exploit that works on 10.4.0 - 10.7.0.
+#### Isto não é mais necessário graças a uma nova vunerabilidade de kernel ARM11 que funciona nos firmwares 10.4.0 até o 10.7.0.
 
-#### Just follow the regular guide.
+#### Siga o guia noralmente.
 
-*The old obsolete guide can be found [here](https://github.com/Plailect/Guide/wiki/Hardmod-Downgrade/70b0d543dc65ed9fb983b57556e3bd9ce1f3ec52) for reference purposes.*
+*O guia antigo está obsoleto, mas por motivos de referência, ele pode ser encontrado [aqui](https://github.com/Plailect/Guide/wiki/Hardmod-Downgrade/70b0d543dc65ed9fb983b57556e3bd9ce1f3ec52) (em inglês)*

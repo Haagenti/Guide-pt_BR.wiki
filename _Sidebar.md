@@ -1,22 +1,22 @@
-[Home](https://github.com/Plailect/Guide/wiki)    
-[FAQ](https://github.com/Plailect/Guide/wiki/FAQ)    
-[Troubleshooting](https://github.com/Plailect/Guide/wiki/Troubleshooting)    
-**[Get Started](https://github.com/Plailect/Guide/wiki/Get-Started)**
+[Home](https://github.com/Haagenti/Guide/wiki)    
+[FAQ (Perguntas Frequentes)](https://github.com/Haagenti/Guide/wiki/FAQ-(Perguntas-Frequentes))    
+[Resolução de Problemas](https://github.com/Haagenti/Guide/wiki/Resolução-de-Problemas)    
+**[Iniciando o Processo](https://github.com/Haagenti/Guide/wiki/Iniciando-o-Processo)**
 
 
-[OTP Info](https://github.com/Plailect/Guide/wiki/OTP-Info)    
-[NAND Size](https://github.com/Plailect/Guide/wiki/NAND-Size)    
-[Device Info](https://github.com/Plailect/Guide/wiki/Device-Info)    
+[Informações sobre o OTP](https://github.com/Haagenti/Guide/wiki/Informações-sobre-o-OTP)    
+[Tamanhos de NAND](https://github.com/Haagenti/Guide/wiki/Tamanhos-de-NAND)    
+[Informações sobre os Aparelhos](https://github.com/Haagenti/Guide/wiki/Informações-sobre-os-Aparelhos)    
 
 
-[Part 1 - Homebrew](https://github.com/Plailect/Guide/wiki/Part-1-(Homebrew))    
-[Part 2 - Downgrading](https://github.com/Plailect/Guide/wiki/Part-2-(Downgrading))    
-[Part 3 - RedNAND](https://github.com/Plailect/Guide/wiki/Part-3-(RedNAND))    
-[Part 4 - Getting the OTP](https://github.com/Plailect/Guide/wiki/Part-4-(Getting-the-OTP))    
-[Part 5 - arm9loaderhax](https://github.com/Plailect/Guide/wiki/Part-5-(arm9loaderhax))     
+[Parte 1 - HomeBrew](https://github.com/Haagenti/Guide/wiki/Parte-1-(HomeBrew))    
+[Parte 2 - Downgrade](https://github.com/Haagenti/Guide/wiki/Parte-2-(Downgrade))    
+[Parte 3 - RedNAND](https://github.com/Haagenti/Guide/wiki/Parte-3-(RedNAND))    
+[Parte 4 - Obtendo o OTP](https://github.com/Haagenti/Guide/wiki/Parte-4-(Obtendo-o-OTP))    
+[Parte 5 - arm9loaderhax](https://github.com/Haagenti/Guide/wiki/Parte-5-(arm9loaderhax))     
 
-[9.2.0 Update](https://github.com/Plailect/Guide/wiki/9.2.0-Update)    
-[Region Changing](https://github.com/Plailect/Guide/wiki/Region-Changing)      
+[Atualização para a versão 9.2.0](https://github.com/Haagenti/Guide/wiki/Atualização-para-a-versão-9.2.0)    
+[Mudança de Região](https://github.com/Haagenti/Guide/wiki/Mudança-de-Região)      
 
-[Donations](https://github.com/Plailect/Guide/wiki/Donations)    
-[Credits](https://github.com/Plailect/Guide/wiki/Credits)    
+[Doações](https://github.com/Haagenti/Guide/wiki/Doações)    
+[Créditos](https://github.com/Haagenti/Guide/wiki/Créditos)    
