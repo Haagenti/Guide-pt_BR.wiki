@@ -13,4 +13,4 @@ Atualmente, o Luma3DS suporta modificações de Region Free, que permitem que os
 Use [este](https://github.com/Haagenti/Guide-pt_BR/wiki/Parte-5-(arm9loaderhax-&-Luma3DS)) link para instalar o Luma3DS (recomendado para iniciantes)    
 Use [este](https://github.com/Haagenti/Guide-pt_BR/wiki/Parte-5-(arm9loaderhax-&-CakesFW)) link para instalar o CakesFW (recomendado para usuários avançados)
 
-## A caráter informativo, saiba que o AuReiNAND mudou de nome oficialmente para Luma3DS.
+## A caráter informativo, saiba que o AuReiNAND mudou oficialmente de nome para Luma3DS.
