@@ -56,24 +56,6 @@ Isso acontece quando a NAND está fragmentada (problema causado por vários moti
 
 Você pode seguir em frente e gravar a imagem na SysNAND por conta e risco. Caso não se sinta seguro você pode tentar desfragmentar a NAND utilizando o Decrypt9 para extrair a partição CTRNAND, montá-la em seu computador utilizando algo como o [OSFMount](http://www.osforensics.com/tools/mount-disk-images.html) e depois desfragmentá-la utilizando algo como o [Defraggler](https://www.piriform.com/defraggler/download/standard).
 
-## <a name="ts_bs_ctrnand" />Tela preta ao iniciar a SysNAND após injetar a CTRNAND
-
-Uma versão anterior do guia erroneamente instruía o backup antes do update em vez do contrário, então o firmware modificado espera uma NAND com versão superior à 10.2, mas recebe uma na versão 9.2.
-
-#####CakesFW
-
-1. Baixe o arquivo [firmware_patched.bin](https://up1.ca/#LQm-QJ3j5htr2vTG6Z2TnA)
-2. Delete o arquivo `firmware_patched.bin` da pasta `/cakes/` da raiz do cartão SD, caso exista
-3. Copie o arquivo `firmware_patched.bin` baixado anteriormente para a pasta `/cakes/` da raiz do cartão SD
-4. Continue a seguir a Parte 5. Depois de atualizar a RedNAND para a última versão, delete o arquivo `firmware_patched.bin` da pasta `/cakes/` da raiz do cartão SD para que seja gerado um novo arquivo
-
-#####Luma3DS
-
-1. Baixe o arquivo [patched_firmware_sys.bin](https://up1.ca/#BBTyUYm47YF3hBwBYhKGsA)
-2. Delete o arquivo `patched_firmware_sys.bin` da pasta `/luma/` da raiz do cartão SD, caso exista
-3. Copie o arquivo `patched_firmware_sys.bin` baixado anteriormente para a pasta `/luma/` da raiz do cartão SD
-4. Continue a seguir a Parte 5. Depois de atualizar a RedNAND para a última versão, delete o arquivo `patched_firmware_sys.bin` da pasta `/luma/` da raiz do cartão SD para que seja gerado um novo arquivo
-
 ## <a name="ts_agb_firm" />Loading AGB_FIRM...
 
 1. As modificações de AGB_FIRM do CakesFW ainda são experimentais e este erro é normal. Você precisará utilizar um [CIA de AGB_FIRM modificado](https://gbatemp.net/threads/390313/) (link em inglês) para suporte a jogos de GBA.
