@@ -17,7 +17,7 @@ Se você está nas versões 10.6.0/10.7.0 e está utilizando um jogo para acessa
 
 #### Instruções
 
-1. Extraia o conteúdo da pasta `starter` contida no arquivo `starter.zip` para a raiz do cartão SD
+1. Extraia o conteúdo da pasta `starter` contida no arquivo `starter.zip` para a raiz do cartão SD e coloque-o no 3DS
 2. Abra o menu de temas do 3DS, mude o tema para qualquer outro, depois volte ao original. Isso inicializará os dados de tema
 3. Abra as configurações do console
 4. Mude a data para `1 de Janeiro de 2000`
