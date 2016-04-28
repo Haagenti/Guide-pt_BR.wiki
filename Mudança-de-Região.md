@@ -40,7 +40,7 @@ A troca de regiões é praticamente desnecessária, já que o Luma3DS agora supo
 9. Pressione Y para realizar o downgrade para a região a qual você deseja trocar
 10. Se você receber um erro antes da instalação, segure o botão power para desligar o 3DS e tente novamente (podem ser necessárias várias tentativas)
 11. Se o aplicativo travar na mensagem "Rebooting in 10 seconds" por mais de 10 segundos, é seguro desligar o 3DS segurando o botão power
-12. Inicie o Decrypt9 por meio do arm9loaderhax segurando, ao ligar o console, o botão X caso você tenha instalado o CakesFW ou L+R caso tenha instalado o Luma3DS (caso contrário, você será levado a uma tela preta)
+12. Inicie o Decrypt9 por meio do arm9loaderhax segurando, ao ligar o console, o botão Start
 13. Selecione a opção "SysNAND Options" e depois "File Dump..."
 14. Selecione "Dump SecureInfo_A" e escolha o arquivo `sysSecureInfo_A`, de modo que você possua um backup do arquivo SecureInfo_A original
 15. Volte para "SysNAND Options" e selecione "File Inject..."
