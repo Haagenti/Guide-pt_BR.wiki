@@ -36,7 +36,7 @@ Para mais informações técnicas sobre a OTP, leia [esta](https://github.com/Ha
 2. Extraia as pastas `OTPHelper` do arquivo zip do OTPHelper e `Decrypt9WIP` do arquivo zip do Decrypt9 zip para a pasta `/3ds/` do cartão SD
 3. Extraia os arquivos `PlaiSysUpdater.cia` do arquivo zip do PlaiSysUpdater, `TinyFormat.cia` do arquivo zip do TinyFormat, e os arquivos `arm11.bin` e `arm9.bin` do arquivo zip do OTPHelper para a raiz do cartão SD
 4. Extraia e sobrescreva a pasta `3DS` do arquivo zip do FBI para a raiz do cartão SD
-5. Reinsira o cartão SD no 3DS, aperte Start e inicie a RedNAND utilizando qualquer firmware modificado (se você seguiu a Parte 3 deste guia, você pode fazer isso iniciando o Luma3DS por meio do HomeBrew Launcher)
+5. Reinsira o cartão SD no 3DS e inicie a RedNAND utilizando qualquer firmware modificado (se você seguiu a Parte 3 deste guia, você pode fazer isso iniciando o Luma3DS através do HomeBrew Launcher)
 6. **CERTIFIQUE-SE DE QUE VOCÊ ESTÁ NA RedNAND (SE VOCÊ SEGUIU A PARTE 3 DO GUIA, CERTIFIQUE-SE DE QUE "EMU" ESTÁ ESCRITO NA FRENTE DO NÚMERO DE VERSÃO NAS CONFIGURAÇÕES DE SISTEMA)**
 7. Atualize a **RedNAND** para a última versão utilizando as configurações do sistema (**NÃO ENTRE NA SEÇÃO DE GERENCIAMENTO DE DADOS OU SAIA DO APLICATIVO DE CONFIGURAÇÕES DE SISTEMA PORQUE ISSO IRÁ REINICIAR O CONSOLE NA SYSNAND**)
 8. Reinicie na SysNAND
