@@ -1,3 +1,5 @@
+[Clique aqui para ler o guia original em inglês](https://github.com/Plailect/Guide/wiki)
+
 #### Leia todas as páginas de introdução antes de começar.
 
 **Antes de começar a seguir o guia, você deve estar ciente dos riscos de hackear um 3DS. TODA vez que você modifica o console, há a possibilidade de que ele quebre SEM MANEIRA DE CONSERTÁ-LO. Isto é raro, mas é possível que aconteça. Por isso, certifique-se de que você está seguindo TODAS as instruções LETRA POR LETRA.**
