@@ -2,13 +2,11 @@ Este passo final do guia tem como objetivo instalar o arm9loaderhax e configurar
 
 Este guia instalará o [Fork do Delebile](https://github.com/delebile/arm9loaderhax) do arm9loaderhax.
 
-**Se você seguiu uma versão antiga deste guia que não incluía a SysNAND atualizada e gostaria de trocar para a SysNAND Atualizada + CakesFW, basta seguir esta Parte por inteiro, mas pule a "Seção II - Instalando o arm9loaderhax"**
-
 **Se você atualmente possui a SysNAND Atualizada + Luma3DS / AuReiNand e gostaria de trocar para a SysNAND Atualizada + CakesFW, basta seguir as partes "Preparação" e "Configurando o CakesFW".**
 
 Este guia utiliza o modo "Updated SysNAND" (SysNAND Atualizada), no qual copiamos a RedNAND para a SysNAND (mantendo todos os jogos, etc.) e instalamos o arm9loaderhax para obter uma SysNAND permanentemente hackeada, de modo que a RedNAND não seja mais necessária.
 
-Também será configurada uma maneira para iniciar o Decrypt9 direto do arm9loaderhax, logo ao ligar o aparelho. Isso permite que possamos corrigir e restaurar a SysNAND a partir de backups em situações que normalmente tornariam o 3DS inutilizável.
+Também será configurada uma maneira para iniciarmos aplicativos direto do arm9loaderhax, logo ao ligar o aparelho. Isso permite que possamos corrigir e restaurar a SysNAND a partir de backups em situações que normalmente tornariam o 3DS inutilizável.
 
 #### Do que você precisa
 
@@ -94,11 +92,13 @@ Também será configurada uma maneira para iniciar o Decrypt9 direto do arm9load
 5. Segure o botão Y ao ligar o sistema para iniciar o EmuNAND9
 6. Selecione a opção "SD Format Options" e depois "Format SD..."
 7. Selecione a opção "Format SD Without EmuNAND"
+8. Ignore a mensagem e continue
 8. Pressione Select no menu principal para ejetar o cartão SD
 9. Coloque o cartão SD em seu computador e copie todos os arquivos do backup do passo 3 de volta
 
 ##### Seção VI - Finalizando a configuração
 
+1. Reinsira o cartão SD no 3DS
 1. Do menu "EmuNAND Manager Options", faça um backup da SysNAND para o arquivo `sysNAND.bin`
 2. Pressione Select no menu principal para ejetar o cartão SD e coloque-o em seu computador
 3. Renomeie o arquivo `sysNAND.bin` para `sysNAND-A9LHAX.bin` e copie-o para algum lugar seguro de seu computador. Isto é um backup da SysNAND com o arm9loaderhax instalado **(O backup deve possuir o mesmo tamanho de algum dos tamanhos citados [nesta](https://github.com/Haagenti/Guide-pt_BR/wiki/Tamanhos-de-NAND) página. Caso contrário, você deve deletá-lo e realizar um novo backup!)**
@@ -106,6 +106,7 @@ Também será configurada uma maneira para iniciar o Decrypt9 direto do arm9load
 5. Reinsira o cartão SD no 3DS e pressione Start para reiniciar
 6. Atualize a SysNAND com firmware modificado para a última versão utilizando as configurações do sistema
 7. Abra o aplicativo Health and Safety (que agora é o FBI)
+8. Selecione a opção "SD"
 8. Navegue até o arquivo `hblauncher_loader.cia` e pressione A para instalar
 9. Saia do aplicativo com o botão Home
 10. Abra o HomeBrew Launcher a partir do ícone no menu inicial pelo menos uma vez para baixar o pacote de instalação
