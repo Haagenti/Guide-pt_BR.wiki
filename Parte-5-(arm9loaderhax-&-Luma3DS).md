@@ -2,17 +2,11 @@ Este passo final do guia tem como objetivo instalar o arm9loaderhax e configurar
 
 Este guia instalará o [Fork do Delebile](https://github.com/delebile/arm9loaderhax) do arm9loaderhax.
 
-**Se você seguiu uma versão antiga deste guia que não incluía a SysNAND atualizada e gostaria de trocar para a SysNAND Atualizada + Luma3DS, basta seguir esta Parte por inteiro, mas pule a "Seção II - Instalando o arm9loaderhax"**
-
 **Se você atualmente possui a SysNAND Atualizada + CakesFW e gostaria de trocar para a SysNAND Atualizada + Luma3DS, basta seguir a parte "Preparação".**
-
-**Se você seguiu uma versão antiga desta página (e já possui a SysNAND Atualizada + Luma3DS), você talvez consiga apenas iniciar o Decrypt9. Se você gostaria de trocar para o novo método, baixe a última versão do Luma3DS e siga a seção "Preparação".**
 
 Este guia utiliza o modo "Updated SysNAND" (SysNAND Atualizada), no qual copiamos a RedNAND para a SysNAND (mantendo todos os jogos, etc.) e instalamos o arm9loaderhax para obter uma SysNAND permanentemente hackeada, de modo que a RedNAND não seja mais necessária.
 
-Também será configurada uma maneira para iniciar o Decrypt9 direto do arm9loaderhax, logo ao ligar o aparelho. Isso permite que possamos corrigir e restaurar a SysNAND a partir de backups em situações que normalmente tornariam o 3DS inutilizável.
-
-Para instruções de como atualizar o Luma3DS, leia [esta página](https://github.com/AuroraWright/Luma3DS/wiki/Installation-and-Upgrade) (em inglês).
+Também será configurada uma maneira para iniciar outros aplicativos direto do arm9loaderhax, logo ao ligar o aparelho. Isso permite que possamos corrigir e restaurar a SysNAND a partir de backups em situações que normalmente tornariam o 3DS inutilizável.
 
 #### Do que você precisa
 
@@ -25,6 +19,7 @@ Para instruções de como atualizar o Luma3DS, leia [esta página](https://githu
 * A última versão do [EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
 * A última versão do [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases)
 * A última versão do [Uncart para arm9loaderhax](https://github.com/AuroraWright/uncart/releases)
+* A última versão do [Luma3DS Updater](https://mega.nz/#!4scyhIgC!TZuJBYYvF0tpGkPeG8_G1VQYWTx9IWVX8DZJahkCrWw) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDeFY0VzFGX0g1d0U))
 * *New 3DS:*
     + O arquivo zip do [firmware bin do NTR para o Luma3DS](https://mega.nz/#!p0tTDJIQ!aikEtlvB8cjq-aJG9jC6GKx4uvlwN6oI9X2m1OY_ylE) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDM016eHZBQV95anc/view?usp=sharing))
 * *3DS Original / 2DS:*
@@ -41,9 +36,10 @@ Para instruções de como atualizar o Luma3DS, leia [esta página](https://githu
 5. Extraia e sobrescreva a pasta `3ds` do arquivo zip do SafeA9LHInstaller para a raiz do cartão SD
 6. Extraia o arquivo `SafeA9LHInstaller.dat` do arquivo zip do SafeA9LHInstaller para a raiz do cartão SD
 7. Extraia o arquivo `hblauncher_loader.cia` do arquivo zip `hblauncher_loader` para a raiz do cartão SD
+4. Copie o arquivo `lumaupdate_1.1.2.cia` para a raiz do cartão SD
 8. Extraia o arquivo `arm9loaderhax.bin` e a pasta `luma` do arquivo zip do Luma3DS para a raiz do cartão SD
 9. Extraia o arquivo `Decrypt9WIP.bin` do arquivo zip do Decrypt9WIP para a pasta `/luma/payloads/` do cartão SD
-10. Na pasta `/luma/payloads`, renomeie o arquivo `Decrypt9WIP.bin` para `def_Dec9.bin`
+10. Na pasta `/luma/payloads`, renomeie o arquivo `Decrypt9WIP.bin` para `start_Dec9.bin`
 11. Extraia e sobrescreva a pasta `3DS` do arquivo zip do EmuNAND9 para a raiz do cartão SD
 12. Extraia o arquivo `EmuNAND9.bin` do arquivo zip do EmuNAND9 para a pasta `/luma/payloads/` do cartão SD
 13. Na pasta `/luma/payloads`, renomeie o arquivo `EmuNAND9.bin` para `y_EmuN9.bin`
@@ -93,11 +89,13 @@ Para instruções de como atualizar o Luma3DS, leia [esta página](https://githu
 5. Segure o botão Y ao ligar o sistema para iniciar o EmuNAND9
 6. Selecione a opção "SD Format Options" e depois "Format SD..."
 7. Selecione a opção "Format SD Without EmuNAND"
+7. Ignore a mensagem e continue
 8. Pressione Select no menu principal para ejetar o cartão SD
 9. Coloque o cartão SD em seu computador e copie todos os arquivos do backup do passo 3 de volta
 
 ##### Seção VI - Finalizando a configuração
 
+1. Reinsira o cartão SD no 3DS
 1. Do menu "EmuNAND Manager Options", faça um backup da SysNAND para o arquivo `sysNAND.bin`
 2. Pressione Select no menu principal para ejetar o cartão SD e coloque-o em seu computador
 3. Renomeie o arquivo `sysNAND.bin` para `sysNAND-A9LHAX.bin` e copie-o para algum lugar seguro de seu computador. Isto é um backup da SysNAND com o arm9loaderhax instalado **(O backup deve possuir o mesmo tamanho de algum dos tamanhos citados [nesta](https://github.com/Haagenti/Guide-pt_BR/wiki/Tamanhos-de-NAND) página. Caso contrário, você deve deletá-lo e realizar um novo backup!)**
@@ -105,11 +103,15 @@ Para instruções de como atualizar o Luma3DS, leia [esta página](https://githu
 5. Reinsira o cartão SD no 3DS e pressione Start para reiniciar
 6. Atualize a sua SysNAND com firmware modificado para a última versão utilizando as configurações do sistema
 7. Abra o aplicativo Health and Safety (que agora é o FBI)
+7. Selecione "SD"
 8. Navegue até o arquivo `hblauncher_loader.cia` e pressione A para instalar
+9. Navegue até o arquivo `lumaupdate_1.1.2.cia` e pressione A para instalar
 9. Saia do aplicativo com o botão Home
 10. Abra o HomeBrew Launcher a partir do ícone no menu inicial pelo menos uma vez para baixar o pacote de instalação
 
 Se tudo seguiu de acordo com o plano, o arm9loaderhax foi instalado no aparelho, a RedNAND foi copiada para a SysNAND e posteriormente deletada, você possuirá um instalador de arquivos CIA e você poderá iniciar o HomeBrew Launcher a partir do menu inicial do 3DS. O console automaticamente iniciará a SysNAND com o Luma3DS.
+
+Agora você poderá usar o aplicativo Luma3DS Updater para atualizar o Luma3DS para a última versão. Basta iniciá-lo e apertar A. *(Isto não é o mesmo que uma atualização de sistema/firwmare. Isto apenas fará o download dos arquivos da última versão do Luma3DS)*
 
 Não será mais possível ligar o console sem o cartão SD inserido, isso é normal.    
 O Luma3DS será iniciado a partir da SysNAND por padrão.    
