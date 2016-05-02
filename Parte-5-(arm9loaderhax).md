@@ -6,11 +6,7 @@ O Luma3DS é um CFW mais rico em recursos e fácil de usar, sendo assim recomend
 
 Atualmente, o Luma3DS suporta modificações de Region Free, que permitem que os usuários instalem jogos de qualquer região sem qualquer outro passo ou modificação. Ele também suporta modificações de AGB_FIRM/TWL_FIRM, que permite que os usuários instalem jogos de GBA e DSi sem a necessidade da modificação manual de arquivos.
 
-**Se você seguiu uma versão antiga deste guia que não incluía a SysNAND Atualizada e deseja realizar a mudança para SysNAND Atualizada + Luma3DS/CakesFW, basta restaurar a SysNAND a partir de um backup feito antes da instalação do arm9loaderhax *(como o arquivo `sysNAND_original.bin`)* usando o Decrypt9 e seguir qualquer um destas duas Partes.**
-
 **Se você já possui a SysNAND Atualizada e deseja trocar de CFW, cada link contém instruções de como trocar de um CFW para o outro.**
 
 Use [este](https://github.com/Haagenti/Guide-pt_BR/wiki/Parte-5-(arm9loaderhax-&-Luma3DS)) link para instalar o Luma3DS (recomendado para iniciantes)    
 Use [este](https://github.com/Haagenti/Guide-pt_BR/wiki/Parte-5-(arm9loaderhax-&-CakesFW)) link para instalar o CakesFW (recomendado para usuários avançados)
-
-## A caráter informativo, saiba que o AuReiNAND mudou oficialmente de nome para Luma3DS.
