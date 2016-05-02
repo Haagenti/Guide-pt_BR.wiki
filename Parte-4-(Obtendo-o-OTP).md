@@ -38,7 +38,7 @@ Para mais informações técnicas sobre a OTP, leia [esta](https://github.com/Ha
 4. Extraia e sobrescreva a pasta `3DS` do arquivo zip do FBI para a raiz do cartão SD
 5. Reinsira o cartão SD no 3DS e inicie a RedNAND utilizando qualquer firmware modificado (se você seguiu a Parte 3 deste guia, você pode fazer isso iniciando o Luma3DS através do HomeBrew Launcher)
 6. **CERTIFIQUE-SE DE QUE VOCÊ ESTÁ NA RedNAND (SE VOCÊ SEGUIU A PARTE 3 DO GUIA, CERTIFIQUE-SE DE QUE "EMU" ESTÁ ESCRITO NA FRENTE DO NÚMERO DE VERSÃO NAS CONFIGURAÇÕES DE SISTEMA)**
-7. Atualize a **RedNAND** para a última versão utilizando as configurações do sistema (**NÃO ENTRE NA SEÇÃO DE GERENCIAMENTO DE DADOS OU SAIA DO APLICATIVO DE CONFIGURAÇÕES DE SISTEMA PORQUE ISSO IRÁ REINICIAR O CONSOLE NA SYSNAND**)
+7. Atualize a **RedNAND** para a última versão utilizando as configurações do sistema (**NÃO ENTRE NA SEÇÃO DE GERENCIAMENTO DE DADOS DO CARTÃO SD OU SAIA DO APLICATIVO DE CONFIGURAÇÕES DE SISTEMA PORQUE ISSO IRÁ REINICIAR O CONSOLE NA SYSNAND**)
 8. Reinicie na SysNAND
 9. **Certifique-se de que a conexão WiFi está ligada (não foi desabilitada pelas configurações de sistema da SysNAND). Caso contrário, você poderá ligá-la novamente retirando a bateria do console por alguns segundos e reinserindo-a**
 10. Abra o HomeBrew Launcher através da SysNAND por meio da porta de entrada de sua escolha
@@ -58,7 +58,7 @@ Para mais informações técnicas sobre a OTP, leia [esta](https://github.com/Ha
 24. Realize um backup da SysNAND para o arquivo `sysNAND_original.bin`
 25. Pressione Select no menu principal para ejetar o cartão SD
 26. Coloque o cartão SD em seu computador e copie os arquivos `sysNAND_original.bin` e `emuNAND_original.bin` para uma pasta segura em seu computador, você precisará destes arquivos no futuro **(Os backups deverão possuir algum dos tamanhos citados [nesta](https://github.com/Haagenti/Guide-pt_BR/wiki/Tamanhos-de-NAND) página. Caso contrário, delete-os e realize novos backups!)**
-27. Delete os arquivos `emuNAND_original.bin` e `sysNAND_original.bin` do cartão SD
+27. Delete o arquivo `emuNAND_original.bin` (se o cartão SD sendo utilizado possuir pouco espaço, também delete o arquivo `sysNAND_original.bin`)
 28. Reinsira o cartão SD no 3DS, aperte Start e Direita ao mesmo tempo para reiniciar e depois inicie a RedNAND utilizando qualquer firmware modificado (se você seguiu a Parte 3 do guia, você pode fazer isso iniciando o Luma3DS através do HomeBrew Launcher)
 29. Inicie o aplicativo Health and Safety (que agora é o FBI) na RedNAND
 30. Navegue até o arquivo `TinyFormat.cia` e pressione A para instalar
@@ -86,7 +86,7 @@ Para mais informações técnicas sobre a OTP, leia [esta](https://github.com/Ha
 12. **A RedNAND estará inutilizável após o downgrade se você estiver utilizando um New 3DS, mas você não conseguirá iniciá-la de qualquer maneira, já que nenhum firmware modificado até o momento consegue iniciar uma RedNAND na versão 2.1.0 (uma tela preta ao tentar iniciar a RedNAND é normal)**
 13. Reinicie o console na SysNAND, e depois inicie o HomeBrew Launcher através da porta de entrada de sua escolha
 14. Abra o OTPHelper
-15. Selecione a opção "One Click Setup" e confirme. Isto pode demorar algum tempo.         
+15. Selecione a opção "One Click Setup" e confirme (caso seja perguntado, não há a necessidade de se realizar um novo backup. Certifique-se de que o backup feito anteriormente foi guardado em algum lugar seguro de seu compudador, ele **será necessário** posteriormente). Isto pode demorar algum tempo.         
 **(Se o processo falhar ou retornar algum erro, NÃO SIGA EM FRENTE ou você pode INUTILIZAR O APARELHO. Você deverá [seguir este guia de resolução de problemas](https://github.com/Haagenti/Guide-pt_BR/wiki/Resolução-de-Problemas#ts_otphelper_verify_fail))**
 16. Cruze os dedos
 17. Reinicie o aparelho
