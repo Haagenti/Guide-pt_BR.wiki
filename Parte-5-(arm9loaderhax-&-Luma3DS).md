@@ -103,7 +103,7 @@ Também será configurada uma maneira para iniciar outros aplicativos direto do 
 5. Reinsira o cartão SD no 3DS e pressione Start para reiniciar
 6. Atualize a sua SysNAND com firmware modificado para a última versão utilizando as configurações do sistema
 7. Abra o aplicativo Health and Safety (que agora é o FBI)
-7. Selecione "SD"
+7. Selecione a opção "SD"
 8. Navegue até o arquivo `hblauncher_loader.cia` e pressione A para instalar
 9. Navegue até o arquivo `lumaupdate_1.1.2.cia` e pressione A para instalar
 9. Saia do aplicativo com o botão Home
