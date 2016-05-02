@@ -16,6 +16,8 @@
 + s_99 pelo apoio emocional
 + dark_samus por ser incrível pra caralho
 + Urbanshadow por corrigir o script Python do Plailect
++ Hamcha pelo Luma3DS Updater
++ codepoet82 pelo Luma3DS Updater em formato CIA
 + Mrrraou por ajudar com suporte
 + Raugo pelo autofirm
 + felipejfc pelo compilador web do a9lhax
