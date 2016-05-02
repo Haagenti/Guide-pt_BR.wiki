@@ -12,7 +12,7 @@
 
 + <a name="faq_need" />**P:** *Do que eu preciso para seguir este guia?*    
   **R:** Este guia pode ser seguido até o final apenas com software gratuito e, **caso o console esteja rodando firmware de versão 10.6.0 ou 10.7.0)**, um jogo compatível.    
-    *Nota: Se você está nas versões de firmware 10.6.0/10.7.0 e está utilizando um jogo para ter acesso aos hacjs, você deverá entrar no HomeBrew Launcher utilizando-o em vez do browserhax ou do menuhax. Após completar o downgrade inicial para o firmware 9.2.0, você não precisará mais do jogo para seguir o resto do guia.*
+    *Nota: Se você está nas versões de firmware 10.6.0/10.7.0 e está utilizando um jogo para ter acesso aos hacks, você deverá entrar no HomeBrew Launcher utilizando-o em vez do browserhax ou do menuhax. Após completar o downgrade inicial para o firmware 9.2.0, você não precisará mais do jogo para seguir o resto do guia.*
 
 + <a name="faq_risky" />**P:** *Quão arriscado é o processo de hackear meu console?*    
   **R:** Bricks (consoles inutilizados) são *basicamente* impossíveis a não ser que você ignore todas as checagens de segurança.
