@@ -48,5 +48,5 @@ Apenas note que os termos EmuNAND e RedNAND referem-se a implementações leveme
 24. Inicie a RedNAND
 25. Abra as configurações do sistema
 26. **Se não estiver escrito "Emu" na frente da versão de firmware, você não iniciou a RedNAND. NÃO ATUALIZE, DESCUBRA O QUE DEU ERRADO**
-27. Atualize a **RedNAND** para a última versão de firmware utilizando as configurações do sistema (**Toda vez que você sai do aplicativo de configurações do sistema ou da seção de gerenciamento de dados, o sistema é reiniciado na SysNAND. Certifique-se de que você iniciou a RedNAND antes de atualizar!**)
+27. Atualize a **RedNAND** para a última versão de firmware utilizando as configurações do sistema (**Toda vez que você sai do aplicativo de configurações do sistema ou da seção de gerenciamento de dados do cartão SD, o sistema é reiniciado na SysNAND. Certifique-se de que você iniciou a RedNAND antes de atualizar!**)
 28. Até o presente momento, toda vez que desejar iniciar a RedNAND, você deverá abrir o Luma3DS através do HomeBrew Launcher. Ao finalizar todos os passos do guia, um firmware modificado será iniciado na SysNAND por padrão
