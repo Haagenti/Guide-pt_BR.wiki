@@ -19,7 +19,7 @@ Também será configurada uma maneira para iniciar outros aplicativos direto do 
 * A última versão do [EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
 * A última versão do [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases)
 * A última versão do [Uncart para arm9loaderhax](https://github.com/AuroraWright/uncart/releases)
-* A última versão do [Luma3DS Updater](https://mega.nz/#!4scyhIgC!TZuJBYYvF0tpGkPeG8_G1VQYWTx9IWVX8DZJahkCrWw) ([mirror](https://drive.google.com/open?id=0BzPfvjeuhqoDeFY0VzFGX0g1d0U))
+* A última versão do [Luma3DS Updater](http://3ds.intherack.com/files/lumaupdate_1.2.0.cia)
 * *New 3DS:*
     + O arquivo zip do [firmware bin do NTR para o Luma3DS](https://mega.nz/#!p0tTDJIQ!aikEtlvB8cjq-aJG9jC6GKx4uvlwN6oI9X2m1OY_ylE) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDM016eHZBQV95anc/view?usp=sharing))
 * *3DS Original / 2DS:*
@@ -36,7 +36,7 @@ Também será configurada uma maneira para iniciar outros aplicativos direto do 
 5. Extraia e sobrescreva a pasta `3ds` do arquivo zip do SafeA9LHInstaller para a raiz do cartão SD
 6. Extraia o arquivo `SafeA9LHInstaller.dat` do arquivo zip do SafeA9LHInstaller para a raiz do cartão SD
 7. Extraia o arquivo `hblauncher_loader.cia` do arquivo zip `hblauncher_loader` para a raiz do cartão SD
-4. Copie o arquivo `lumaupdate_1.1.2.cia` para a raiz do cartão SD
+4. Copie o arquivo `lumaupdate_1.2.0.cia` para a raiz do cartão SD
 8. Extraia o arquivo `arm9loaderhax.bin` e a pasta `luma` do arquivo zip do Luma3DS para a raiz do cartão SD
 9. Extraia o arquivo `Decrypt9WIP.bin` do arquivo zip do Decrypt9WIP para a pasta `/luma/payloads/` do cartão SD
 10. Na pasta `/luma/payloads`, renomeie o arquivo `Decrypt9WIP.bin` para `start_Dec9.bin`
