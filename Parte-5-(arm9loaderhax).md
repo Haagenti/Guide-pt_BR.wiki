@@ -52,7 +52,7 @@ Também será configurada uma maneira para iniciar outros aplicativos direto do 
 14. Extraia o arquivo `arm9loaderhax.bin` do arquivo zip do Uncart para a pasta `/luma/payloads/` no cartão SD
 15. Na pasta `/luma/payloads`, renomeie `arm9loaderhax.bin` para `x_Uncart.bin`
 16. Extraia o conteúdo do arquivo `slotkey_input.zip` para a raiz do cartão SD
-17. Extraia o arquivo `firmware.bin` do arquivo zip do firmware bin do NTR para o Luma3DS para a pasta `/luma/` do cartão SD
+17. Extraia o arquivo `firmware.bin` do arquivo zip do firmware NTR para Luma3DS para a pasta `/luma/` do cartão SD
 18. Copie o arquivo de backup `emuNAND_original.bin` feito na Seção I da Parte 4 para a raiz do cartão SD
 
 ##### Seção II - Instalando o arm9loaderhax
