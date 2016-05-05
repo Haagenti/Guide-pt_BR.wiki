@@ -1,4 +1,4 @@
-#### A opção de instalação do CakesFW foi removida pela falta de foco de seu desenvolvedor e pela [baixa popularidade](http://i.imgur.com/iEC5KHt.png)
+#### A opção de instalação do CakesFW foi removida pela falta de foco de seu desenvolvedor e pela [baixa popularidade](http://i.imgur.com/zoKDiD1.png)
 
 (se o CakesFW realmente for apropriado para você, você pode instalá-lo sem a ajuda deste guia)
 
