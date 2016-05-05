@@ -1,6 +1,6 @@
 O HomeBrew Launcher possui várias portas de entrada (maneiras de iniciá-lo). A maneira mais comum é o browserhax, que inicia o HomeBrew Launcher usando nada além do browser do próprio 3DS. Depois, pode-se instalar o menuhax, que permite que você segure um botão enquanto o console liga para iniciar o HomeBrew Launcher antes que o resto do sistema inicie.
 
-Se o console está entre as versões 9.0.0 e 9.8.0, você pode seguir este guia, mas você não precisa realizar o passo de mudar a data e a hora no começo.
+Se o console está entre as versões 9.0.0 e 9.8.0, você pode seguir este guia, mas você não precisa realizar o passo de mudança de data e hora.
 
 Se você está entre as versões 9.9.0 e 10.5.0, você deve seguir o guia passo por passo.
 
