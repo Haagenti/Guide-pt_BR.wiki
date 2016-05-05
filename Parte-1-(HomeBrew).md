@@ -4,7 +4,12 @@ Se o console está entre as versões 9.0.0 e 9.8.0, você pode seguir este guia,
 
 Se você está entre as versões 9.9.0 e 10.5.0, você deve seguir o guia passo por passo.
 
-Se você está entre as versões 10.6.0 e 10.7.0, você pode seguir as instruções do ninjhax, que necessita do jogo Cubic Ninja, [aqui](http://smealum.github.io/ninjhax2/) (em inglês). Se você possui o Powersaves para editar os saves de jogos em cartucho ou acesso a outro 3DS que já possui o HomeBrew Launcher, você pode utilizar o [oot3dhax](https://github.com/yellows8/oot3dhax) (em inglês - necessita do jogo Ocarina of Time 3D) ou o [supermysterychunkhax](https://smd.salthax.org/) (em inglês - necessita do jogo Pokémon Super Mystery Dungeon). As vulnerabilidades que habilitavam o browserhax e o menuhax foram corrigidas no firmware 10.6.0 e não funcionarão em sistemas com firmwares posteriores.
+Se você está entre as versões 10.6.0 e 10.7.0, você pode seguir as instruções para: 
++ [Ninjhax](http://smealum.github.io/ninjhax2/) (link em inglês), que necessita do jogo Cubic Ninja
++ [oot3djax](https://github.com/yellows8/oot3dhax) (link em inglês), que necessita do jogo Ocarina of Time 3D e o Powersaves para editar os saves de jogos em cartucho ou acesso a outro 3DS que já possui o HomeBrew Launcher
++ [~~supermysterychunkhax~~](https://smd.salthax.org/) ~~(link em inglês), que necessita do jogo Pokémon Super Mystery Dungeone o Powersaves para editar os saves de jogos em cartucho ou acesso a outro 3DS que já possui o HomeBrew Launcher~~ **o supermysterychunkhax é, até o momento, [incompatível com o processo de downgrade](http://gbatemp.net/threads/supermysterychunkhax-savegame-exploit-for-super-mystery-dungeon.423926/page-9#post-6303617) (link em inglês)**    
+
+As vulnerabilidades que habilitavam o browserhax e o menuhax foram corrigidas no firmware 10.6.0 e não funcionarão em sistemas com firmwares posteriores.
 
 Se a versão de firmware for inferior à 9.0.0, você pode seguir as instruções para atualizar o sistema para a versão 9.2.0-20 [aqui](https://github.com/Haagenti/Guide-pt_BR/wiki/Atualização-para-a-versão-9.2.0). O browserhax não é suportado em versões inferiores à 9.0.0.
 
