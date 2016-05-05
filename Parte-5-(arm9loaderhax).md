@@ -124,7 +124,7 @@ O Luma3DS será iniciado a partir da SysNAND por padrão.
 Segure o botão Select ao ligar o console para iniciar o menu de configuração do Luma3DS.    
 Segure o botão Start ao ligar o console para iniciar o Decrypt9, uma ferramenta completa para gerenciamento de NAND.    
 Segure o botão Y ao ligar o console para iniciar o EmuNAND9, uma ferramenta completa para gerenciamento da RedNAND e do cartão SD.    
-Segure o botão X ao ligar o console para iniciar o Uncart, uma ferramenta para [converter um jogo de cartucho](https://www.reddit.com/r/3dshacks/comments/40etaz/) para um arquivo instalável. (no guia do link, em inglês, substitua todas as citações de "Brahma" por "arm9loaderhax")      
+Segure o botão X ao ligar o console para iniciar o Uncart, uma ferramenta para [converter um jogo de cartucho](https://www.reddit.com/r/3dshacks/comments/4hwuhf/) para um arquivo instalável. (no guia do link, em inglês, substitua todas as citações de "Brahma" por "arm9loaderhax")      
 Você pode remover quaisquer arquivos extra da raiz do SD que não estiverem na imagem abaixo.
 
 ![Cartão SD](http://i.imgur.com/OxjXC1O.png)
