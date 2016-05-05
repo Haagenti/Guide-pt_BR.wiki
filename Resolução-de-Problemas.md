@@ -58,10 +58,6 @@ Isso acontece quando a NAND está fragmentada (problema causado por vários moti
 
 Você pode seguir em frente e gravar a imagem na SysNAND por conta e risco. Caso não se sinta seguro você pode tentar desfragmentar a NAND utilizando o Decrypt9 para extrair a partição CTRNAND, montá-la em seu computador utilizando algo como o [OSFMount](http://www.osforensics.com/tools/mount-disk-images.html) e depois desfragmentá-la utilizando algo como o [Defraggler](https://www.piriform.com/defraggler/download/standard).
 
-## <a name="ts_agb_firm" />Loading AGB_FIRM...
-
-1. As modificações de AGB_FIRM do CakesFW ainda são experimentais e este erro é normal. Você precisará utilizar um [CIA de AGB_FIRM modificado](https://gbatemp.net/threads/390313/) (link em inglês) para suporte a jogos de GBA.
-
 ## <a name="ts_otp_helper" />O OTPHelper / Decrypt9 não consegue restaurar / encontrar meu backup de NAND
 
 1. Certifique-se de que existe uma pasta chamada `Decrypt9` na **raiz** do cartão SD
@@ -91,16 +87,11 @@ Você pode seguir em frente e gravar a imagem na SysNAND por conta e risco. Caso
 
 1. Verifique se você possui um pacote funcional.
    1. Verifique se o arquivo `arm9loaderhax.bin` existe na raiz do cartão SD.
-   2. Se você estiver utilizando a versão para o Luma3DS do guia, verifique se
+   2. Verifique se
       1. O arquivo `/luma/firmware.bin` existe; e
       2. Se o arquivo`/luma/firmware.bin` é da versão correta para o aparelho.
-   3. Se você estiver utilizando a versão para o CakesFW do guia, verifique se
-      1. O arquivo `/arm9bootloader.bin` existe;
-      2. Os arquivos `/Cakes/firmware.bin` e `/Cakes/firmkey.bin` existem e são da versão correta para o aparelho; e
-      3. Se o arquivo `/boot_config.ini` existe.
 2. Tente iniciar o Decrypt9
-   1. No CakesFW, segure X ao ligar o aparelho
-   2. No Luma3DS, segure Start ao ligar o aparelho
+   1. Segure Start ao ligar o aparelho
 3. Tente utilizar o [pacote de testes](https://mega.nz/#!YxMiGDhB!VZLv2XPSqFFzEhf4kGMXAdQtSpIGvnp2vu2W1j4o7cc/) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDanVaR3FTUTFqNFU/view?usp=sharing)).
    1. Renomeie o arquivo `/arm9loaderhax.bin`, caso exista, para qualquer outra coisa.
    2. Extraia o arquivo `arm9loaderhax.bin` a partir do arquivo acima para a raiz do cartão SD.

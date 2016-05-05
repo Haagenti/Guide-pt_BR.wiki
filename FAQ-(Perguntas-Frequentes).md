@@ -1,8 +1,8 @@
 + <a name="faq_latestfw" />**P:** *Estou na última versão de firmware. Posso hackear meu 3DS?*    
   **R:** Normalmente a resposta seria não, mas até o presente momento, a última versão de firmware (10.7.0) é hackeável desde que você possua um jogo compatível.
 
-+ <a name="faq_updatecfw" />**P:** *Como eu atualizo o CakesFW / Luma3DS?*    
-  **R:** Geralmente você só precisa copiar a última versão para o cartão SD e sobrescrever a versão antiga. De todo modo, fique atento às notas da última versão, pois estas podem contem instruções adicionais.
++ <a name="faq_updatecfw" />**P:** *Como eu atualizo o Luma3DS?*    
+  **R:** Use o Luma3DS Updater.
 
 + <a name="faq_rednand" />**P:** *Qual a diferença entre RedNAND e EmuNAND?*    
   **R:** RedNAND e EmuNAND são dois tipos diferentes de [redirecionamento de NAND](http://3dbrew.org/wiki/NAND_Redirection) (link em inglês) com pequenas diferenças na maneira em que funcionam por trás dos panos. A mais vantagem de usar RedNAND em vez de EmunNAND é que RedNAND *sempre* utilizará o menor [tamanho de NAND](https://github.com/Haagenti/Guide-pt_BR/wiki/Tamanhos-de-NAND) que o aparelho oferece, infepente do tamanho do chip da SysNAND. Por exemplo, para um New 3DS com um chip NAND interno de 1.8GB, só serão utilizados 1.2GB para todos os backups da RedNAND.
@@ -31,9 +31,6 @@
 
 + <a name="faq_regionfree" />**P:** *Ao fim do guia, poderei rodar jogos de outras versões?*    
   **R:** O Luma3DS suporta patches Region Free, que permitem a instalação de jogos de qualquer região sem quaisquer outras modificações ou passos.
-
-+ <a name="faq_arn2cakes" />**P:** *Como eu atualizo meu 3DS da versão antiga do guia para a SysNAND Atualizada + CakesFW / Luma3DS?*    
-  **R:** Basta restaurar a SysNAND de um backup de antes da instalação do arm9loaderhack e seguir a [Parte 5 - arm9loaderhax](https://github.com/Haagenti/Guide-pt_BR/wiki/Parte-5-(arm9loaderhax)) por completo.
 
 + <a name="faq_updates" />**P:** *É seguro atualizar meu console após a instalação de um CFW (firmware modificado) na minha SysNAND?*    
   **R:** Sim, mas se você se sentir apreensivo(a), você pode esperar pela confirmação da comunidade de que tudo está funcionando.

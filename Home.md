@@ -18,7 +18,7 @@ Você será guiado através dos seguintes passos:
 2. Realização de downgrade para o firmware 9.2.0, de modo a reabilitar as vulnerabilidades do kernel ARM9
 3. Downgrade para o firmware 2.1.0, para conseguir o OTP único do console
 4. Restauração do firmware 9.2.0
-5. Instalação do arm9loaderhax com os firmware modificados CakesFW ou Luma3DS para execução de código de maneira permanente na SysNAND
+5. Instalação do arm9loaderhax com o firmware modificado Luma3DS para execução de código de maneira permanente na SysNAND
 
 
 **Se tudo der certo, você não perderá dado algum durante o processo. O console continuará com todos os jogos, o NNID, saves, etc..**
