@@ -6,7 +6,10 @@ Se o aparelho não liga, procure a seção que for relevante a você e siga as i
 
 ## <a name="ts_bs_rednand" />Tela preta ao tentar iniciar a RedNAND
 
-1. Restaure a RedNAND a partir de um backup. *(Se você seguiu o guia corretamente, você já deve ter um backup)*
+1. Tente resetar as configurações do Luma3DS e corrija as opções
+   1. Delete o arquivo `/luma/config.bin` do cartão SD
+   2. Reconfigure as opções ao iniciar
+2. Restaure a RedNAND a partir de um backup. *(Se você seguiu o guia corretamente, você já deve ter um backup)*
 
 ## <a name="ts_otphelper_verify_fail" />O OTPHelper não consegue verificar minha NAND
 
@@ -27,7 +30,7 @@ Siga os passos referentes ao erro que estiver aparecendo.
 11. Selecione a opção "EmuNAND FIRM1 Inject" e depois o arquivo `firm.bin`
 12. Pressione o B até retornar ao menu principal
 13. Selecione a opção "One Click Setup"
-14. Se após executar estes passos ainda existir erro, restaure a SysNAND a partir do backup `SysNAND_original.bin`, restoraure a RedNAND a partir do arquivo `emuNAND_formatted.bin` e recomece a partir da Parte 4 - Seção II - Passo 9.
+14. Se após executar estes passos ainda existir erro, restaure a SysNAND a partir do backup `sysNAND_original.bin`, restaure a RedNAND a partir do arquivo `emuNAND_formatted.bin` e recomece a partir da Parte 4 - Seção II - Passo 9.
 
 ####"Validation Stage 1: FAILED" e "Validation Stage 2: FAILED"  
 
@@ -90,6 +93,9 @@ Você pode seguir em frente e gravar a imagem na SysNAND por conta e risco. Caso
    2. Verifique se
       1. O arquivo `/luma/firmware.bin` existe; e
       2. Se o arquivo`/luma/firmware.bin` é da versão correta para o aparelho.
+2. Tente resetar as configurações do Luma3DS e corrija as opções
+   1. Delete o arquivo `/luma/config.bin` do cartão SD
+   2. Reconfigure as opções ao iniciar
 2. Tente iniciar o Decrypt9
    1. Segure Start ao ligar o aparelho
 3. Tente utilizar o [pacote de testes](https://mega.nz/#!YxMiGDhB!VZLv2XPSqFFzEhf4kGMXAdQtSpIGvnp2vu2W1j4o7cc/) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDanVaR3FTUTFqNFU/view?usp=sharing)).
