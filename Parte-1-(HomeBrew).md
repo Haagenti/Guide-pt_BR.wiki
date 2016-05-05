@@ -36,6 +36,6 @@ Se você está nas versões 10.6.0/10.7.0 e está utilizando um jogo para acessa
 12. Volte para o menu principal do menuhax_manager, e então selecione "Configure/check haxx trigger..."
 13. Aperte A para continuar, e então selecione "Type1"
 14. Segure para baixo no D-Pad e então clique na tela de toque; este é o botão recomendado para iniciar o menuhax neste guia porque ele não interfere com nenhuma outra função das ferramentas que utilizaremos
-15. retorne para o menu principal do menuhax_manager e aperte B depois Start para retornar ao HomeBrew Launcher
+15. Retorne para o menu principal do menuhax_manager e aperte B depois Start para retornar ao HomeBrew Launcher
 16. Aperte Start para reiniciar o sistema
 17. Agora você pode segurar para baixo no D-Pad enquanto o console liga para iniciar o HomeBrew Launcher
