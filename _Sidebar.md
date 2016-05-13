@@ -16,7 +16,7 @@
 [Parte 5 - arm9loaderhax](https://github.com/Haagenti/Guide-pt_BR/wiki/Parte-5-(arm9loaderhax))     
 
 [Atualização para a versão 9.2.0](https://github.com/Haagenti/Guide-pt_BR/wiki/Atualização-para-a-versão-9.2.0)    
-[Mudança de Região](https://github.com/Haagenti/Guide-pt_BR/wiki/Mudança-de-Região)
+[Mudança de Região](https://github.com/Haagenti/Guide-pt_BR/wiki/Mudança-de-Região)    
 [Downgrade com Modificação de Hardware](https://github.com/Haagenti/Guide-pt_BR/wiki/Downgrade-com-Modificação-de-Hardware/)      
 
 [Doações](https://github.com/Haagenti/Guide-pt_BR/wiki/Doações)    
