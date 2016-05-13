@@ -20,6 +20,7 @@
 + codepoet82 pelo Luma3DS Updater em formato CIA
 + Mrrraou por ajudar com suporte
 + Raugo pelo autofirm
++ Reboot.ms pela versão modificada do autofirm
 + felipejfc pelo compilador web do a9lhax
 + AuroraWright pelo SafeA9LHInstaller
 + d0k3 pelo OTPHelper, pelo Decrypt9WIP, e pelo EmuNAND9

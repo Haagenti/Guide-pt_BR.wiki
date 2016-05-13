@@ -37,7 +37,7 @@ Siga os passos referentes ao erro que estiver aparecendo.
 1. Verifique o arquivo `otphelper.log` e cheque quais títulos falharam na verificação de hash TMD
 2. Baixe a última versão do [GodMode9](https://github.com/d0k3/GodMode9/releases)
 3. Extraia a pasta `GodMode9` do arquivo zip `GodMode9` para a pasta `/3ds/` na raiz do cartão SD
-4. Inicie o HomeBrew Launcher na SysNAND através da porta de entrada de sua escolha
+4. Inicie o Homebrew Launcher na SysNAND através da entrada de sua escolha
 5. Inicie o GodMode9 **(Tenha MUITO cuidado com esta ferramenta, ela pode inutilizar o aparelho se você deletar algo importante com ela)**
 6. Selecione a opção (na tela inferior) `emuNAND CTRNAND`
 7. Selecione `title`
@@ -83,7 +83,7 @@ Você pode seguir em frente e gravar a imagem na SysNAND por conta e risco. Caso
    1. Segure o botão power para desligar o 3DS.
    2. Segure L+R+A+Cima.
    3. Ligue 3DS.
-   4. Se você entrar no modo de recuperação, atualize o 3DS *apeanas se você possui uma porta de entrada que funcione na última versão de firmware* e tente realizar downgrade novamente.
+   4. Se você entrar no modo de recuperação, atualize o 3DS *apeanas se você possui uma entrada que funcione na última versão de firmware* e tente realizar downgrade novamente.
 4. O 3DS pode estar inutilizável. Para ajuda, contate algum operador do canal [#3dshacks no Rizon IRC](https://qchat.rizon.net/?channels=3dshacks&uio=d4) (em inglês).
 
 ## <a name="ts_sys_a9lh" />Tela preta ao iniciar a SysNAND depois de instalar o arm9loaderhax

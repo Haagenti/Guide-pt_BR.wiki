@@ -4,7 +4,7 @@ Se você realizou downgrade para a versão 2.1.0 **em um 3DS Original, 2DS ou Ne
 
 Se você realizou downgrade para a versão 2.1.0 **em um 3DS Original ou 2DS**, mas por algum motivo não tem **nenhum backup funcional da NAND** (com o browser funcionando ou não), você pode atualizar utilizando algum [jogo em cartucho](http://www.3dsdb.com/) que contenha um update para a versão 4.X e depois seguir [este guia](https://github.com/Haagenti/Guide-pt_BR/wiki/Atualização-para-a-versão-9.2.0).
 
-Se você realizou downgrade para a versão 2.1.0 **em um New 3DS** mas por algum motivo não tem **nenhum backup funcional da NAND** (com o browser funcionando ou não), até o atual momento o sistema estará inutilizável. Uma possível solução já está sendo pesquisada. Para entender como isso poderá ser feito, leia [este](http://gbatemp.net/threads/424476/page-3#post-6305930) post (link em inglês).
+Se você realizou downgrade para a versão 2.1.0 **em um New 3DS** mas por algum motivo não tem **nenhum backup funcional da NAND** (com o browser funcionando ou não), até o atual momento o sistema estará inutilizável. Uma solução praticamente funcional está descrita [neste](https://gbatemp.net/threads/424476/) post (link em inglês).
 
 Se você realizou downgrade para a versão 2.1.0 em um **New 3DS** ou **2DS** e **deixou o Wireless desligado** (com o browser funcionando ou não), você pode ligar o wireless novamente removendo a bateria por alguns segundos e depois ligando novamente.
 

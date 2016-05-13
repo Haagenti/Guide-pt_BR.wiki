@@ -1,4 +1,12 @@
-Esta parte do guia lhe ajudará com o processo de downgrade de firmware para a versão 9.2.0 (a última versão que nos dá controle total sob o sistema) usando o software PlaiSysUpdater.
+Todas as variações do sysUpdater, não apenas o PlaiSysUpdater, têm uma chance muito pequena de causar o que chamamos de "soft brick" depois que o downgrade é finalizado e o aparelho reinicia. Isto causará que o aparelho reinicie diretamente à tela de erro da Nintendo que instrui o desligamento do console.
+
+O motivo para tal é desconhecido, mas pode ser previnido executando uma formatação do aparelho antes do processo de downgrade.
+
+Caso o erro aconteça, ele pode apenas ser corrigido entrando no modo de recuperação (A + R + L + Cima no direcional) e atualizando para a última versão de sistema.
+
+Até o momento, a última versão de sistema (11.0.0) bloqueia completamente todas as tentativas de downgrade a partir de software e, se este erro acontecer, não será possível realizar downgrade a menos que seja utilizado uma [modificação de hardware](https://github.com/Haagenti/Guide-pt_BR/Downgrade-com-Modificação-de-Hardware).
+
+*Se você encontrar este erro e não conseguir utilizar o modo de recuperação, você pode editar as configurações de conexão de modo que o aparelho falhe a conectar-se com a Internet.*
 
 Esta versão do PlaiSysUpdater (que é compatível com aparelhos rodando firmwares superiores à versão 9.2.0) utiliza uma vulnerabilidade instável, e por isso podem ser necessárias várias tentativas até que as opções apareçam na tela.
 
@@ -8,9 +16,23 @@ Por mais que um sistema com downgrade parcial possa exibir que está no firmware
 
 **Você DEVE realizar o downgrade com o pacote correto para o console e região. Caso contrário, o aparelho ficará INUTILIZÁVEL.**
 
+**Se o aparelho se encontra na versão 11.0.0, um downgrade por meio de hardware DEVE ser realizado para que esta parte seja concluída com sucesso.**
+
+#### Resumo
+
+O 3DS possui dois processadores incorporados, o arm9 e o arm11. O processador arm11 roda todos os jogos e aplicativos, enquanto o arm9 é responsável pela segurança do sistema em geral, como o gerenciamento de chaves e a verificação de assinaturas.
+
+Para conseguir acesso ao Homebrew Launcher, quebra-se a camada externa do [sistema de segurança do 3DS](https://smealum.github.io/3ds/32c3/#/19) (link em inglês), o espaço de usuário arm11. Isto significa que os privilégios de execução são os mesmos de qualquer outro jogo ou aplicativo. Porém, faz-se necessário ir além.
+
+A vulnerabilidade de kernel arm9 mais recente que funcionava sem passos adicionais ou sem hardware externo foi corrigida com o firmware 9.3.0, ou seja, para conseguir os níveis mais elevados de acesso (que permitem a instalação do arm9loaderhax) é necessário realizar downgrade para uma versão anterior à 9.3.0.
+
+Neste caso, uma vulnerabilidade do kernel arm11 chamada ["svchax"](https://github.com/aliaspider/svchax) (link em inglês) será explorada para que se consiga instalar ou desinstalar os chamados "system titles", que são componentes do sistema operacional do 3DS. Isto permite que o firmware atual seja substituído com um mais antigo, recuperando assim o acesso a vulnerabilidades previamente corrigidas.
+
+Para uma explicação mais detalhada sobre o sistema de segurança do 3DS, leia [este](http://yifan.lu/2016/04/06/the-3ds-cryptosystem/) post no blog do [yifanlu](https://github.com/yifanlu/) (link em inglês).
+
 #### Do que você precisa
 
-* HomeBrew Launcher e uma porta de entrada instalada (como o menuhax)
+* Homebrew Launcher e uma entrada instalada (como o menuhax)
 * A última versão do [PlaiSysUpdater](https://github.com/Plailect/PlaiSysUpdater/releases/)
 * A última versão do [EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
 * O arquivo zip com o firmware 9.2.0 para o console e região:
@@ -36,7 +58,8 @@ Por mais que um sistema com downgrade parcial possa exibir que está no firmware
 3. Delete qualquer pasta chamada `updates` do cartão SD, caso exista alguma
 4. Extraia a pasta `updates` do arquivo zip do firmware 9.2.0 para a raiz do cartão SD
 5. Remova o cartão SD de seu computador e coloque-o no 3DS
-6. Acesse o HomeBrew Launcher (se você seguiu a parte anterior, você pode fazer isso ligando o 3DS enquanto segura Baixo no D-Pad)
+6. Acesse o Homebrew Launcher (se você seguiu a parte anterior, você pode fazer isso ligando o 3DS enquanto segura para baixo no direcional)
+**Se a entrada sendo utilizada for o supermysterychunkhax, qualquer aplicativo homebrew (como o menuhax_manager) deve ser aberto e em seguida fechado para que se retorne para o Homebrew Launcher (o que consertará o conteúdo da memória do console). Se isto não for feito, o svchax não iniciará corretamente.**
 7. Abra o PlaiSysUpdater
 8. Se as opções não aparecerem na tela, segure o botão power para desligar o 3DS e tente novamente (várias tentativas podem ser necessárias)
 9. Se as opções aparecerem, siga em frente
@@ -48,9 +71,9 @@ Por mais que um sistema com downgrade parcial possa exibir que está no firmware
 15. Se o aplicativo travar na mensagem "Rebooting in 10 seconds" por mais de 10 segundos, é seguro desligar o 3DS segurando o botão power
 16. Se você receber uma tela preta depois de realizar o downgrade, [siga este guia para resolução de problemas](https://github.com/Haagenti/wiki/Resolução-de-Problemas#ts_sys_down)
 17. Quando o sistema reiniciar ou você ligá-lo novamente, mude o tema para qualquer outro e depois retorne para o antigo, para que assim a versão antiga do menuhax seja removida
-18. Reinstale o menuhax utilizando o browserhax e o HomeBrew Launcher (você não precisa reconfigurar nada, apenas aperte "install" depois de abrir o menuhax_manager)
+18. Reinstale o menuhax utilizando o browserhax e o Homebrew Launcher (você não precisa reconfigurar nada, apenas aperte "install" depois de abrir o menuhax_manager)
 19. Abra as configurações do sistema, a versão deverá ser a 9.2.0
-20. Abra o HomeBrew Launcher usando a porta de entrada de sua escolha (como o menuhax)
+20. Abra o Homebrew Launcher usando a entrada de sua escolha (como o menuhax)
 21. Abra o EmuNAND9 **(várias tentativas podem ser necessárias)**
 22. Vá para "EmuNAND Manager Options" e faça um backup da SysNAND para `sysNAND.bin`
 23. Aperte Select no menu principal para ejetar o cartão SD

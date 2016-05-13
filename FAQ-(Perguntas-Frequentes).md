@@ -1,5 +1,5 @@
 + <a name="faq_latestfw" />**P:** *Estou na última versão de firmware. Posso hackear meu 3DS?*    
-  **R:** Normalmente a resposta seria não, mas até o presente momento, a última versão de firmware (10.7.0) é hackeável desde que você possua um jogo compatível.
+  **R:** A versão 11.0.0 só pode ser hackeada através de uma [modificação de hardware](https://github.com/Haagenti/Guide-pt_BR/wiki/Downgrade-com-Modificação-de-Hardware) que requer a solda de um acesso direto à NAND.
 
 + <a name="faq_updatecfw" />**P:** *Como eu atualizo o Luma3DS?*    
   **R:** Use o Luma3DS Updater.
@@ -12,13 +12,13 @@
 
 + <a name="faq_need" />**P:** *Do que eu preciso para seguir este guia?*    
   **R:** Este guia pode ser seguido até o final apenas com software gratuito e, **caso o console esteja rodando firmware de versão 10.6.0 ou 10.7.0)**, um jogo compatível.    
-    *Nota: Se você está nas versões de firmware 10.6.0/10.7.0 e está utilizando um jogo para ter acesso aos hacks, você deverá entrar no HomeBrew Launcher utilizando-o em vez do browserhax ou do menuhax. Após completar o downgrade inicial para o firmware 9.2.0, você não precisará mais do jogo para seguir o resto do guia.*
+    *Nota: Se você está utilizando um jogo para ter acesso aos hacks, você deverá entrar no Homebrew Launcher utilizando-o em vez do browserhax ou do menuhax. Após completar o downgrade inicial para o firmware 9.2.0, você não precisará mais do jogo para seguir o resto do guia.*
 
 + <a name="faq_risky" />**P:** *Quão arriscado é o processo de hackear meu console?*    
   **R:** Bricks (consoles inutilizados) são *basicamente* impossíveis a não ser que você ignore todas as checagens de segurança.
 
 + <a name="faq_piracy" />**P:** *Ao fim do guia, poderei instalar jogos piratas?*    
-  **R:** Sim.
+  **R:** [Yes](https://github.com/HouseBreaker/Shameless/). Não me faça quaisquer outras perguntas relacionadas a pirataria pois as mesmas não serão respondidas.
 
 + <a name="faq_piracy_online" />**P:** *Posso jogar online com jogos piratas sem ser banido?*    
   **R:** Se você instalou o jogo por meio de um arquivo CIA, você não será banido. Se você está usando um flashcart (como o Sky3DS), você poderá ser banido.
@@ -27,7 +27,7 @@
   **R:** Eles são necessários somente para flashcarts. Se você instalou o jogo por meio de um arquivo CIA, você não precisa deles.
 
 + <a name="faq_homebrew" />**P:** *Posso rodar aplicativos e emuladores ao fim do guia?*    
-  **R:** Sim! Firmwares modificados não apenas permitem o uso do HomeBrew Launcher como também lhe permitem acesso a hacks em todas as versões, o que significa que você pode ter o console hackeado para sempre, mesmo após updates.
+  **R:** Sim! Firmwares modificados não apenas permitem o uso do Homebrew Launcher como também lhe permitem acesso a hacks em todas as versões, o que significa que você pode ter o console hackeado para sempre, mesmo após updates.
 
 + <a name="faq_regionfree" />**P:** *Ao fim do guia, poderei rodar jogos de outras versões?*    
   **R:** O Luma3DS suporta patches Region Free, que permitem a instalação de jogos de qualquer região sem quaisquer outras modificações ou passos.

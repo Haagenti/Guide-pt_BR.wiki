@@ -8,13 +8,13 @@ Este guia foi escrito de maneira a levar um 3DS totalmente sem modificações e 
 
 **Caso você não saiba exatamente qual tipo de 3DS você possui, clique [aqui](https://github.com/Haagenti/Guide-pt_BR/wiki/Informações-sobre-os-Aparelhos) para imagens de cada tipo de console.**
 
-Este guia funcionará no New 3DS, no 3DS original e no 2DS; nas regiões EUR, JAP e USA; e nos firmwares de versão 10.7.0 ou inferior.
+Este guia funcionará no New 3DS, no 3DS original e no 2DS; nas regiões EUR, JAP e USA; e nos firmwares de versão 11.0.0 ou inferior.
 
 Este guia utilizará o arm9loaderhax, o mais novo e melhor método de iniciar umfirmware modificado. Ele nos dá controle quase completo do sistema milissegundos após ser ligado, que é um efeito similar ao do BootMii (utilizado para hackear o Wii). Os benefícios são muitos, portanto, recomenda-se seguir este guia e não qualquer outro que utilize software desatualizado (como menuhax ou rxTools). (Utilizaremos o rxTools somente caso você precise atualizar o firmware do console para a versão 9.2.0 pois nada mais suporta versões de firmware tão desatualizadas.)
 
 Você será guiado através dos seguintes passos:  
 
-1. Obtenção de uma porta de entrada para o HomeBrew Launcher, para que seja possível a execução de software no console
+1. Obtenção de uma entrada para o Homebrew Launcher, para que seja possível a execução de software no console
 2. Realização de downgrade para o firmware 9.2.0, de modo a reabilitar as vulnerabilidades do kernel ARM9
 3. Downgrade para o firmware 2.1.0, para conseguir o OTP único do console
 4. Restauração do firmware 9.2.0
