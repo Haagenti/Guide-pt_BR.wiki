@@ -10,7 +10,7 @@ Este guia foi escrito de maneira a levar um 3DS totalmente sem modificações e 
 
 Este guia funcionará no New 3DS, no 3DS original e no 2DS; nas regiões EUR, JAP e USA; e nos firmwares de versão 11.0.0 ou inferior.
 
-Este guia utilizará o arm9loaderhax, o mais novo e melhor método de iniciar umfirmware modificado. Ele nos dá controle quase completo do sistema milissegundos após ser ligado, que é um efeito similar ao do BootMii (utilizado para hackear o Wii). Os benefícios são muitos, portanto, recomenda-se seguir este guia e não qualquer outro que utilize software desatualizado (como menuhax ou rxTools). (Utilizaremos o rxTools somente caso você precise atualizar o firmware do console para a versão 9.2.0 pois nada mais suporta versões de firmware tão desatualizadas.)
+Este guia utilizará o arm9loaderhax, o melhor e mais atual método para iniciar firmwares modificados. Ele nos dá controle quase completo do sistema poucos milissegundos após seu início, que é um efeito similar ao do BootMii (método utilizado para hackear o Wii). Os benefícios são muitos, portanto recomenda-se seguir este guia e não qualquer outro que utilize métodos desatualizados (como menuhax ou rxTools). (Utilizaremos o rxTools somente caso você precise atualizar o firmware do console para a versão 9.2.0 pois nada mais suporta versões de firmware tão desatualizadas.)
 
 Você será guiado através dos seguintes passos:  
 
@@ -21,13 +21,13 @@ Você será guiado através dos seguintes passos:
 5. Instalação do arm9loaderhax com o firmware modificado Luma3DS para execução de código de maneira permanente na SysNAND
 
 
-**Se tudo der certo, você não perderá dado algum durante o processo. O console continuará com todos os jogos, o NNID, saves, etc..**
+**Se tudo der certo, você não perderá dado algum durante o processo. O console continuará com todos os jogos, o NNID, saves, etc. intactos.**
 
-Os consoles das regiões China, Coréia e Taiwan foram lançados após a versão de firmware 4.X, que não permite a extração do OTP. Portanto, sistemas destas regiões *não* poderão realizar o downgrade para obtenção do OTP e instalação do arm9loaderhax.
+Os consoles das regiões China (C), Coréia (K) e Taiwan (T) foram lançados após a versão de firmware 4.X, que não permite a extração do OTP. Portanto, sistemas destas regiões *não* poderão realizar o downgrade para obtenção do OTP e instalação do arm9loaderhax.
 
-Uma grande parte deste guia é dedicada a backups da NAND e downgrades, portanto o processo inteiro por demorar *várias horas* graças ao processador lento do 3DS.
+Uma grande parte deste guia é dedicada a backups de NAND e downgrades, portanto o processo inteiro pode demorar *várias horas* graças ao processador relativamente lento do 3DS.
 
-As regiões C, K e T podem temporariamente ser trocadas por U, E, or J; mas isto está fora do escopo deste guia.
+As regiões C, K e T podem temporariamente ser trocadas por U, E, ou J; mas isto está fora do escopo deste guia.
 
 Este guia foi traduzido por mim, mas originalmente escrito por Plailect. O processo todo foi desenvolvido e refinado pelas pessoas do canal IRC [#Cakey no Freenode](http://webchat.freenode.net/?channels=%23Cakey) (em inglês). Acesse a página de créditos para ver todos os envolvidos, este guia não existiria sem eles.
 
