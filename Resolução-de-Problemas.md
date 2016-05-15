@@ -9,7 +9,7 @@ Você copiou o arquivo `arm9loaderhax.bin` errado para o cartão SD (você dever
 
 1. Utilize o arquivo `arm9loaderhax.bin` correto
    1. Extraia o arquivo `arm9loaderhax.bin` do arquivo zip do Luma3DS para a raiz do cartão SD
-   2. Reinicie o console e continue
+   2. Reinicie o console segurando o botão Select e continue
 
 ## <a name="ts_bs_rednand" />Tela preta ao tentar iniciar a RedNAND
 
