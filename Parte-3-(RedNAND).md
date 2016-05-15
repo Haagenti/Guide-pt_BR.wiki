@@ -40,7 +40,7 @@ Em seguida, a RedNAND será atualizada para a última versão de firmware mas a 
 
 1. Copie o os arquivos `slot0x11key96.bin` e `slot0x25keyX.bin` para a raiz do cartão SD
 2. Extraia o arquivo `Luma3DS.dat`, a pasta `3ds` e a pasta `luma` do arquivo zip do Luma3DS para a raiz do cartão SD
-3. Extraia o arquivo `firmware.bin` do arquivo zip do firmware bin do NTR para o Luma3DS para a pasta `/luma/` do cartão SD
+3. **Extraia o arquivo `firmware.bin` do arquivo zip do firmware bin do NTR para o Luma3DS para a pasta `/luma/` do cartão SD**
 3. Extraia e sobrescreva a pasta `3ds` do arquivo zip do EmuNAND9 para a raiz do cartão SD
 4. Extraia a pasta `TinyFormat` do arquivo zip do TinyFormat para a pasta `/3ds/` do cartão SD
 5. **Faça backup de todos os arquivos que estiverem no cartão SD para uma pasta em seu computador. Todos os arquivos do cartão serão deletados no próximo passo**
