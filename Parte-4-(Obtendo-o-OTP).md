@@ -109,6 +109,7 @@ Se a RedNAND / EmuNAND foi atualizada para a versão 11.0.0 ou superior, coloque
 8. Reinsira o cartão SD no 3DS, pressione Start e Direita ao mesmo tempo para reiniciar, e inicie o 3DS na RedNAND utilizando qualquer firmware modificado
 9. Abra o PlaiSysUpdater **na RedNAND**
 10. Pressione X para realizar o downgrade da RedNAND para a versão 2.1.0
+  + **Se for exibido um erro ao realizar o downgrade relacionado ao NFIRM, certifique-se de que você leu a seção superior à parte "Resumo" e realizou todas as instruções relevantes**
 11. Se você encontrar um erro em qualquer ponto durante o downgrade, restaure o backup `emuNAND_formatted.bin` da RedNAND iniciando a SysNAND e utilizando o OTPHelper através do Homebrew Menu. Depois, você pode tentar novamente o downgrade na RedNAND, restaurando novamente o backup até que o downgrade finalize sem erros. *Este downgrade pode precisar de várias tentativas até que tudo dê certo. Continue tentando até que tudo funcione corretamente*     
 12. **A RedNAND estará inutilizável após o downgrade se você estiver utilizando um New 3DS, mas você não conseguirá iniciá-la de qualquer maneira, já que nenhum firmware modificado até o momento consegue iniciar uma RedNAND na versão 2.1.0 (uma tela preta ao tentar iniciar a RedNAND é normal)**
 13. Reinicie o console na SysNAND, e depois inicie o Homebrew Launcher através da entrada de sua escolha
