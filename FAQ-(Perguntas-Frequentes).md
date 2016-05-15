@@ -1,14 +1,17 @@
 + <a name="faq_latestfw" />**P:** *Estou na última versão de firmware. Posso hackear meu 3DS?*    
   **R:** A versão 11.0.0 só pode ser hackeada através de uma [modificação de hardware](https://github.com/Haagenti/Guide-pt_BR/wiki/Downgrade-com-Modificação-de-Hardware) que requer a solda de um acesso direto à NAND.
 
++ <a name="faq_n3ds" />**P:** *Preciso fazer algo diferente em um New 3DS do que eu faria em um 3DS Original/2DS?*    
+  **R:** Com a exceção de algumas versões de arquivos diferentes, o processo é o mesmo para todos os modelos de aparelho, já que o OTPHelper detecta automaticamente qual modelo está sendo utilizado e executa a ação necessária ao selecionar a opção "One Click Setup".
+
 + <a name="faq_updatecfw" />**P:** *Como eu atualizo o Luma3DS?*    
   **R:** Use o Luma3DS Updater.
 
 + <a name="faq_rednand" />**P:** *Qual a diferença entre RedNAND e EmuNAND?*    
   **R:** RedNAND e EmuNAND são dois tipos diferentes de [redirecionamento de NAND](http://3dbrew.org/wiki/NAND_Redirection) (link em inglês) com pequenas diferenças na maneira em que funcionam por trás dos panos. A mais vantagem de usar RedNAND em vez de EmunNAND é que RedNAND *sempre* utilizará o menor [tamanho de NAND](https://github.com/Haagenti/Guide-pt_BR/wiki/Tamanhos-de-NAND) que o aparelho oferece, infepente do tamanho do chip da SysNAND. Por exemplo, para um New 3DS com um chip NAND interno de 1.8GB, só serão utilizados 1.2GB para todos os backups da RedNAND.
 
-+ <a name="faq_gatewaysky" />**P:** *Ouvi falar de um algo que eu preciso comprar para hackear meu 3DS (Gateway, Sky3DS, etc), eu preciso disso?*    
-  **R:** Não. O arm9loaderhax é um metodo superior de carregar hacks que roda logo ao ligar o sistema e abre a oportunidade para coisas como firmwares modificados.
++ <a name="faq_gatewaysky" />**P:** *Ouvi falar de algo que eu preciso comprar para hackear meu 3DS (Gateway, Sky3DS, etc), eu preciso disso?*    
+  **R:** Não. O arm9loaderhax é um metodo melhor de inciar hacks que roda logo ao ligar o sistema e permite a instalação de coisas como firmwares modificados e mais.
 
 + <a name="faq_need" />**P:** *Do que eu preciso para seguir este guia?*    
   **R:** Este guia pode ser seguido até o final apenas com software gratuito e, **caso o console esteja rodando firmware de versão 10.6.0 ou 10.7.0)**, um jogo compatível.    
@@ -50,8 +53,8 @@
 + <a name="faq_NNID" />**P:** *O que acontece com o meu NNID?*    
   **R:** Se você começou o guia com um NNID associado ao console e seguiu todos os passos corretamente, você continuará com o mesmo NNID ao final.
 
-+ <a name="faq_systransfer" />**P:** *E a função System Transfer?*    
-  **R:** Após completar o guia, você poderá realizar transferências de sistemas de/para um sistema hackeado exatamente da mesma maneira que você faria para um console normal, com a exceção de que você perderá todo o conteúdo (jogos/temas/DLC) não original durante a transferência. Jogos salvos serão transferidos mesmo para os jogos que foram perdidos no processo.
++ <a name="faq_systransfer" />**P:** *E a função "System Transfer" (Transferência de sistema)?*    
+  **R:** Após completar o guia, você poderá realizar transferências de sistemas de/para um sistema hackeado exatamente da mesma maneira que você faria para um console normal ou com EmuNAND, com a exceção de que você perderá todo o conteúdo (jogos/temas/DLC) não original durante a transferência. Jogos salvos serão transferidos mesmo para os jogos que foram perdidos no processo.
 
 + <a name="faq_nopc" />**P:** *Posso seguir o guia sem ter um computador (ex. com um celular Android)?*    
   **R:** Você pode conseguir completar até a Parte 3 do guia (RedNAND). De todo modo, a Parte 4 necessita de um computador para injetar o FBI no aplicativo Health & Safety.
