@@ -63,7 +63,7 @@ Durante este procedimento, também serão instalados aplicativos como: **FBI** *
 4. **Copie o arquivo `OTP.bin` específico do console (obtido após a Parte 4) para a pasta `/a9lh/` na raiz do cartão SD**
 5. Extraia e sobrescreva a pasta `3ds` do arquivo zip do SafeA9LHInstaller para a raiz do cartão SD
 6. Extraia o arquivo `SafeA9LHInstaller.dat` do arquivo zip do SafeA9LHInstaller para a raiz do cartão SD
-7. Extraia o arquivo `hblauncher_loader.cia` do arquivo zip `hblauncher_loader` para a raiz do cartão SD
+7. Extraia o arquivo `hblauncher_loader.cia` do arquivo zip do hblauncher_loader para a raiz do cartão SD
 4. Copie o arquivo `lumaupdate_1.2.0.cia` para a raiz do cartão SD
 8. Extraia o arquivo `arm9loaderhax.bin` e a pasta `luma` do arquivo zip do Luma3DS para a raiz do cartão SD
 9. Extraia o arquivo `Decrypt9WIP.bin` do arquivo zip do Decrypt9WIP para a pasta `/luma/payloads/` do cartão SD
@@ -85,7 +85,9 @@ Durante este procedimento, também serão instalados aplicativos como: **FBI** *
 3. Inicie o SafeA9LHInstaller
 5. Selecione a opção "Full Install"
 6. O instalador irá instalar o arm9loaderhax no aparelho (isso é bem rápido)
-7. O 3DS deverá reiniciar no menu do CakesFW. Se você ver apenas uma tela preta, [siga este guia de resolução de problemas](https://github.com/Haagenti/Guide-pt_BR/wiki/Resolução-de-Problemas#ts_sys_a9lh).
+7. Segure Select para iniciar o console no menu de configuração do Luma3DS.     
+  + Se for apresentada apenas uma tela preta, [siga este guia de resolução de problemas](https://github.com/Haagenti/Guide-pt_BR/wiki/Resolução_de_Problemas#ts_sys_a9lh).    
+  + Se o console iniciar no SafeA9LHInstaller, [siga este guia de resolução de problemas](https://github.com/Haagenti/Guide-pt_BR/wiki/Resolução_de_Problemas#ts_safe_a9lh).
 
 ##### Seção III - Configurando o Luma3DS
 
