@@ -5,7 +5,7 @@ Se o aparelho não liga, procure a seção que for relevante a você e siga as i
 **Se você ainda não conseguir resolver o problema e necessita de ajuda, faça upload de todos os arquivos .log relevantes da raiz do cartão SD no site [Up1](https://up1.ca/) e volte preparado com uma descrição detalhada do problema e do que você já tentou fazer para resolvê-lo.**
 
 ## <a name="ts_safe_a9lh" />Após a instalação do arm9loaderhax o console é iniciado diretamente para o SafeA9LHInstaller
-1. Você copiou o arquivo `arm9loaderhax.bin` errado para o cartão SD (você deveria apenas copiar a pasta `3ds` e o arquivo `SafeA9LHInstaller.dat`).
+1. Você copiou o arquivo `arm9loaderhax.bin` errado para o cartão SD (você deveria apenas ter extraído a pasta `3ds` e o arquivo `SafeA9LHInstaller.dat` a partir do zip do SafeA9LHInstaller).
    1. Extraia o arquivo `arm9loaderhax.bin` do arquivo zip do Luma3DS para a raiz do cartão SD
    2. Reinicie o console e continue
 
