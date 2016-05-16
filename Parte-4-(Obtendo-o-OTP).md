@@ -63,7 +63,6 @@ Se a RedNAND / EmuNAND foi atualizada para a versão 11.0.0 ou superior, coloque
 1. **Agora é uma boa hora de usar um [gerenciador de saves](https://github.com/meladroit/svdt/releases) para realizar o backup de todos os saves de jogos instalados que você desejar guardar (realize dos passos 10 a 18 e depois instale o CIA do [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases)) (apenas caso inesperadamente dê errado)**
 2. Extraia as pastas `OTPHelper` do arquivo zip do OTPHelper e `Decrypt9WIP` do arquivo zip do Decrypt9 zip para a pasta `/3ds/` do cartão SD
 3. Extraia os arquivos `PlaiSysUpdater.cia` do arquivo zip do PlaiSysUpdater, `TinyFormat.cia` do arquivo zip do TinyFormat, e os arquivos `arm11.bin` e `arm9.bin` do arquivo zip do OTPHelper para a raiz do cartão SD
-4. Extraia e sobrescreva a pasta `3DS` do arquivo zip do FBI para a raiz do cartão SD
 5. Reinsira o cartão SD no 3DS e inicie a RedNAND utilizando qualquer firmware modificado (se você seguiu a Parte 3 deste guia, isto pode ser feito iniciando o Luma3DS a partir do Homebrew Launcher)
 11. **CERTIFIQUE-SE DE QUE O APARELHO ESTÁ NA RedNAND (SE VOCÊ SEGUIU A PARTE 3 DESTE GUIA, CERTIFIQUE-SE DE QUE A PALAVRA "EMU" APARECE NA FRENTE DA VERSÃO DO SISTEMA NAS CONFIGURAÇÕES)**
 10. Atualize a **RedNAND** para a última versão utilizando as configurações do sistema caso a mesma já não esteja atualizada (**NÃO ENTRE NO MENU DE GERENCIAMENTO DE DADOS DO CARTÃO SD OU SAIA DO APLICATIVO DE CONFIGURAÇÕES DO SISTEMA JÁ QUE ISTO FARÁ O SISTEMA REINICAR NA SYSNAND**)	
@@ -92,7 +91,7 @@ Se a RedNAND / EmuNAND foi atualizada para a versão 11.0.0 ou superior, coloque
 31. Aperte o botão Home para sair do FBI e execute o TinyFormat através do novo ícone instalado no menu inicial
 32. Pressione Y para formatar a **RedNAND**
 33. Reinicie o console na RedNAND e complete as configurações iniciais do sistema *sem* efetuar login com o Nintendo Network ID
-34. **Repita os passos 30 até 34, isto não é opcional (em outras palavras, você deverá usar o TinyFormat para formatar a RedNAND duas vezes - se não o fizer, o console poderá ficar inutilizável após realizar o downgrade)**
+34. **Repita os passos 29 até 33. Isto **não** é opcional (em outras palavras, você deverá usar o TinyFormat para formatar a RedNAND duas vezes - se não o fizer, o console poderá ficar inutilizável após realizar o downgrade)**
 35. Remova quaisquer modificações feitas no TWL do console ou o PlaiSysUpdater irá retornar um erro      
 (se você não tem ideia do que isso significa, não se preocupe. Grande parte dos usuários não precisa realizar este passo)
 36. Inicie o aplicativo Health and Safety Application (que agora é o FBI)
