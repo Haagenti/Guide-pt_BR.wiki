@@ -59,7 +59,7 @@ Para uma explicação mais detalhada sobre o sistema de segurança do 3DS, leia 
 4. Extraia a pasta `updates` do arquivo zip do firmware 9.2.0 para a raiz do cartão SD
 5. Remova o cartão SD de seu computador e coloque-o no 3DS
 6. Acesse o Homebrew Launcher (se você seguiu a parte anterior, você pode fazer isso ligando o 3DS enquanto segura para baixo no direcional)
-**Se a entrada sendo utilizada for o supermysterychunkhax, qualquer aplicativo homebrew (como o menuhax_manager) deve ser aberto e em seguida fechado para que se retorne para o Homebrew Launcher (o que consertará o conteúdo da memória do console). Se isto não for feito, o svchax não iniciará corretamente.**
+**Se a entrada sendo utilizada for o supermysterychunkhax ou o smashbroshax, qualquer aplicativo homebrew (como o menuhax_manager) deve ser aberto e em seguida fechado para que se retorne para o Homebrew Launcher (o que consertará o conteúdo da memória do console). Se isto não for feito, o svchax não iniciará corretamente.**
 7. Abra o PlaiSysUpdater
 8. Se as opções não aparecerem na tela, segure o botão power para desligar o 3DS e tente novamente (várias tentativas podem ser necessárias)
 9. Se as opções aparecerem, siga em frente
