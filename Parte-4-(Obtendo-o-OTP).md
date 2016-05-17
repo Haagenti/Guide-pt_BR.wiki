@@ -14,7 +14,7 @@ Para mais informações técnicas sobre a OTP, leia [esta](https://github.com/Ha
 
 **O downgrade DEVERÁ ser realizado com o pacote referente à região do console ou O 3DS SERÁ INUTILIZADO.**
 
-*Se o aparelho estiver com ReiNand instalado, há a necessidade de se compilar o último commit do mesmo ou instalar outro firmware modificado como o Luma3DS. A última versão do ReiNand não possui a [correção](https://github.com/Reisyukaku/ReiNand/commit/110668eb75d9db3f2d750cf2caf75ac73958a564) para realizar o downgrade do NATIVE_FIRM na EmuNAND/RedNAND e por isso o PlaiSysUpdater falhará 100% das vezes ao rodar a partir do ReiNand v4.0.*
+*Se o aparelho estiver com ReiNand instalado, ele DEVERÁ estar na última versão (4.1 ou superior) ou o PlaiSysUpdater falhará 100% das vezes.*
 
 **Se você estiver utilizando o Luma3DS e NÂO seguiu a Parte 3 deste guia anteriormente, você deverá copiar o arquivo `firmware.bin` apropriado ao seu console da Parte 3 para a pasta `/luma/` do cartão SD. Do contrário, o downgrade irá falhar.**
 
