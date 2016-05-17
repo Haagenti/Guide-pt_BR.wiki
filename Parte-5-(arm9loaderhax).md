@@ -57,7 +57,8 @@ Durante este procedimento, também serão instalados aplicativos como: **FBI** *
 
 ##### Seção I - Preparação
 
-1. Delete a pasta `Decrypt9` da raiz do cartão SD caso exista uma
+1. Delete a pasta `Decrypt9` da raiz do cartão SD caso a mesma exista
+2. Delete a pasta `EmuNAND9` da raiz do cartão SD caso a mesma exista
 2. Extraia a pasta `a9lh` do arquivo `data_input.zip` para a raiz do cartão SD
 3. Extraia e sobrescreva a pasta `a9lh` do arquivo `payload_input.zip` para a raiz do cartão SD
 4. **Copie o arquivo `OTP.bin` específico do console (obtido após a Parte 4) para a pasta `/a9lh/` na raiz do cartão SD**
