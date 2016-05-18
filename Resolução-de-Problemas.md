@@ -41,6 +41,8 @@ Siga os passos referentes ao erro que estiver aparecendo.
 
 ####"Validation Stage 1: FAILED" e "Validation Stage 2: FAILED"  
 
+**ESTES PASSOS APLICAM-SE APENAS A ERROS RELACIONADOS A ARQUIVOS .TMD E NÃO A ERROS COM ARQUIVOS .APP**
+
 1. Verifique o arquivo `otphelper.log` e cheque quais títulos falharam na verificação de hash TMD
 2. Baixe a última versão do [GodMode9](https://github.com/d0k3/GodMode9/releases)
 3. Extraia a pasta `GodMode9` do arquivo zip `GodMode9` para a pasta `/3ds/` na raiz do cartão SD
