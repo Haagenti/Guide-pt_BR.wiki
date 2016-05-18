@@ -16,7 +16,7 @@ As vulnerabilidades que habilitavam o browserhax e o menuhax foram corrigidas no
 
 Se a versão de firmware for inferior à 9.0.0, você pode seguir as instruções para atualizar o sistema para a versão 9.2.0-20 [aqui](https://github.com/Haagenti/Guide-pt_BR/wiki/Atualização-para-a-versão-9.2.0). O browserhax não é suportado em versões inferiores à 9.0.0.
 
-Se você está nas versões 10.6.0/10.7.0 e está utilizando um jogo para acessar os hacks, você deverá iniciar o Homebrew Launcher por meio do jogo em vez do menuhax. Após realizar o downgrade para a versão 9.2.0, você não precisará mais do jogo para seguir o resto deste guia.
+Se o console está nas versões 10.6.0/10.7.0 e você estiver utilizando um jogo para acessar os hacks, sempre inicie o Homebrew Launcher por meio do jogo em vez do menuhax. Após realizar o downgrade para a versão 9.2.0, o jogo não será mais necessário para seguir o resto deste guia.
 
 #### Resumo
 
