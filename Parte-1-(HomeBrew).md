@@ -2,9 +2,9 @@ O Homebrew Launcher possui várias portas de entrada (maneiras de iniciá-lo). A
 
 Se o console está entre as versões 9.0.0 e 9.8.0, você pode seguir este guia, mas você não precisa realizar o passo de mudança de data e hora.
 
-Se você está entre as versões 9.9.0 e 10.5.0, você deve seguir o guia passo por passo.
+Se o console está entre as versões 9.9.0 e 10.5.0, você deve seguir o guia passo por passo.
 
-Se você está entre as versões 10.6.0 e 11.0.0, você pode seguir as instruções para as várias entradas alternativas abaixo *em vez de seguir esta página*: 
+Se o console está entre as versões 10.6.0 e 11.0.0 ou o browser do aparelho possuir uma versão (os últimos dois dígitos do número da versão de firmware, por exemplo: 11.0.0**-33**) inferior à versão **-20**, você deve seguir as instruções para as várias entradas alternativas abaixo *em vez de seguir esta página*: 
 + [Ninjhax](http://smealum.github.io/ninjhax2/) (link em inglês), que necessita do jogo Cubic Ninja **(temporariamente não-funcional com o FIRM 11.0.0, um update está a caminho; não se aplica a usuários de modificações via hardware)**
 + [smashbroshax](https://gbatemp.net/threads/397194/) (link em inglês) (requer Super Smash Bros. e **funciona apenas no New 3DS**) 
 + [oot3dhax](https://github.com/yellows8/oot3dhax) (link em inglês), que necessita do jogo Ocarina of Time 3D e o Powersaves para editar os saves de jogos em cartucho ou acesso a outro 3DS que já possui o Homebrew Launcher **(temporariamente não-funcional com o FIRM 11.0.0, um update está a caminho; não se aplica a usuários de modificações via hardware)**
