@@ -41,7 +41,8 @@ Siga os passos referentes ao erro que estiver aparecendo.
 
 ####"Validation Stage 1: FAILED" e "Validation Stage 2: FAILED"  
 
-**ESTES PASSOS APLICAM-SE APENAS A ERROS RELACIONADOS A ARQUIVOS .TMD E NÃO A ERROS COM ARQUIVOS .APP**
+**ESTES PASSOS APLICAM-SE APENAS A ERROS RELACIONADOS A ARQUIVOS .TMD E NÃO A ERROS COM ARQUIVOS .APP**    
+**Se você estiver tendo algum problema relacionado a arquivos .app, você deve restaurar a SysNAND a partir do arquivo `sysNAND_original.bin`, a RedNAND a partir do arquivo `emuNAND_formatted.bin` e tentar novamente a partir da Parte 4 - Seção II - Passo 9.**
 
 1. Verifique o arquivo `otphelper.log` e cheque quais títulos falharam na verificação de hash TMD
 2. Baixe a última versão do [GodMode9](https://github.com/d0k3/GodMode9/releases)
